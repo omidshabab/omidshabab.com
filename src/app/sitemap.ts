@@ -3,7 +3,7 @@ import { headers } from "next/headers";
 import { routes } from "@/config/routes";
 import { isIndexingEnabled } from "@/lib/seo";
 
-const BASE_URL = "https://dastyare.social";
+const BASE_URL = "https://omidshabab.com";
 
 export const dynamic = "force-dynamic";
 

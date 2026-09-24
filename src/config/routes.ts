@@ -1,4 +1,4 @@
-export const indexableRoutes: string[] = ["/", "/creator-studio"];
+export const indexableRoutes: string[] = ["/"];
 
 export const routes = {
   default: "/",

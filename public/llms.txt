@@ -1,0 +1,34 @@
+# omidshabab.com
+
+> Weekly build-in-public reports on building Dastyare Social — real numbers, real decisions, no highlight reel.
+
+Omid Shabab is a self-taught builder and the founder of Dastyare Social.
+This site documents the build in real time for founders and investors:
+weekly reports, the reasoning behind major decisions as they are made,
+and an honest read on what is working and what is not.
+
+## Pages
+
+- [Home](https://omidshabab.com/): Build-in-public homepage — headline,
+  value props, problem, benefit blocks, launch timeline, FAQ, newsletter signup.
+
+## Newsletter
+
+- Topic: weekly build-in-public report (shipped work, misses, real numbers).
+- Signup: name (optional) + email (required) via the on-page form.
+- Contact: hey@omidshabab.com
+
+## Social profiles
+
+- https://github.com/omidshabab
+- https://instagram.com/omidshabab_channel
+- https://www.tiktok.com/@omidshabab_channel
+- https://x.com/omidshabab_com
+- https://www.youtube.com/@omidshabab_channel
+- https://www.linkedin.com/in/omid-shabab/
+
+## Brand assets
+
+- Profile image: https://omidshabab.com/profile-image.png
+- Favicon: https://omidshabab.com/favicon.ico
+- App icon: https://omidshabab.com/icon.png

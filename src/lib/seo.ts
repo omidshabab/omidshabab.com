@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { routes } from "@/config/routes";
 
 const PRODUCTION_HOSTS = new Set([
-  "dastyare.social",
-  "www.dastyare.social",
+  "omidshabab.com",
+  "www.omidshabab.com",
 ]);
 
 export function normalizeHost(host: string): string {
