@@ -15,12 +15,14 @@ const DOCK_ITEMS = [
     tooltip: "Omid Shabab",
     src: "/profile-image.png",
     external: false,
+    avatar: true,
   },
   {
     href: "https://dastyare.social",
     label: "DS —",
     tooltip: "Dastyare Social — ORG",
     external: true,
+    avatar: false,
   },
 ];
 
@@ -80,9 +82,7 @@ const Dock = () => {
     };
 
     const resetIcons = () => {
-      dock
-        .querySelectorAll<HTMLDivElement>(".dock-icon")
-        .forEach((icon) => {
+      dock.querySelectorAll<HTMLDivElement>(".dock-icon").forEach((icon) => {
         gsap.to(icon, {
           scale: 1,
           y: 0,
@@ -144,12 +144,24 @@ const Dock = () => {
                 target={item.external ? "_blank" : undefined}
                 rel={item.external ? "noopener noreferrer" : undefined}
                 className={cn(
-                  "h-10 w-10 rounded-xl flex justify-center items-center bg-primary/5 duration-900 overflow-hidden border border-primary/5",
+                  "h-10 w-10 flex justify-center items-center bg-primary/5 duration-900 overflow-hidden border border-primary/5",
+                  item.avatar ? "rounded-full" : "rounded-xl",
                   active && "border-primary/15",
                 )}
                 aria-label={item.tooltip}
               >
-                {item.src ? (
+                {item.avatar && item.src ? (
+                  <div className="p-0.5 border border-primary/15 rounded-full">
+                    <Image
+                      src={item.src}
+                      alt={item.label}
+                      width={32}
+                      height={32}
+                      loading="lazy"
+                      className="aspect-square rounded-full"
+                    />
+                  </div>
+                ) : item.src ? (
                   <Image
                     src={item.src}
                     alt={item.label}

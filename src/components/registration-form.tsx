@@ -8,6 +8,7 @@ import { capture, captureException, identify } from "@/lib/posthog";
 import { cn } from "@/lib/utils";
 import { useRouter, usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import type { ReactNode } from "react";
 
 const sanitizeText = (value: string) =>
   value
@@ -100,6 +101,10 @@ const RegistrationForm = ({
   emailOnly = false,
   source = "website",
   triggerVariant = "primary",
+  dialog_title,
+  dialog_description,
+  continue_label = "continue —",
+  submit_label = "Save My Seat — Now",
 }: {
   primary_cta: string;
   cta_location?: string;
@@ -107,6 +112,10 @@ const RegistrationForm = ({
   emailOnly?: boolean;
   source?: string;
   triggerVariant?: "primary" | "secondary";
+  dialog_title?: ReactNode;
+  dialog_description?: ReactNode;
+  continue_label?: string;
+  submit_label?: string;
 }) => {
   const router = useRouter();
   const pathname = usePathname();
@@ -345,13 +354,18 @@ const RegistrationForm = ({
             ) : (
               <>
                 <div className="text-[25px] leading-8">
-                  Lock In <span className="text-primary">Your Spot</span> for
-                  Wednesday <span className="text-primary">— Don&apos;t Lose</span> Your
-                  Seat
+                  {dialog_title ?? (
+                    <>
+                      Lock In <span className="text-primary">Your Spot</span>{" "}
+                      for Wednesday{" "}
+                      <span className="text-primary">— Don&apos;t Lose</span>{" "}
+                      Your Seat
+                    </>
+                  )}
                 </div>
                 <div className="text-[20px] opacity-80">
-                  — registration closes when this week&apos;s session starts. Miss it,
-                  and you&apos;re waiting for the next one
+                  {dialog_description ??
+                    "— registration closes when this week's session starts. Miss it, and you're waiting for the next one"}
                 </div>
               </>
             )}
@@ -454,8 +468,8 @@ const RegistrationForm = ({
                       ? "You're on the list —"
                       : "Notify Me When It Launches"
                   : show_phone_input
-                    ? "Save My Seat — Now"
-                    : "continue —"}
+                    ? submit_label
+                    : continue_label}
               </Button>
             </Field>
           </FieldGroup>

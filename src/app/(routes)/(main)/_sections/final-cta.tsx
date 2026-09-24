@@ -3,6 +3,17 @@
 import RegistrationForm from "@/components/registration-form";
 import SectionWrapper from "@/components/section-wrapper";
 
+const newsletter_dialog = {
+  dialog_title: (
+    <>
+      Never Miss a <span className="text-primary">Build Report —</span>
+    </>
+  ),
+  dialog_description:
+    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
+  submit_label: "Follow Build — Now",
+};
+
 const LandingFinalCTASectionV1 = ({
   webhookUrl,
 }: {
@@ -12,23 +23,20 @@ const LandingFinalCTASectionV1 = ({
     <SectionWrapper className="justify-center items-center">
       <div className="max-w-xl text-center pt-5 flex flex-col gap-y-2.5 items-center">
         <h3>
-          Be the First to Know{" "}
+          Watch a Personal Brand Company Get Built{" "}
           <span className="text-primary">
-            When You Can Stop Getting Lost in Someone Else&apos;s Feed.
+            by Someone ACTUALLY Building His Own
           </span>
         </h3>
-        <p>
-          One email. That&apos;s it — we&apos;ll let you know the moment
-          it&apos;s live.
-        </p>
+        <p>Weekly Reports, Real Numbers, No Highlight Reel</p>
 
         <div className="pt-5">
           <RegistrationForm
-            primary_cta="Notify Me When It Launches"
+            primary_cta="Follow Build — Now"
             cta_location="final-cta"
             webhookUrl={webhookUrl}
-            emailOnly
             source="website"
+            {...newsletter_dialog}
           />
         </div>
       </div>

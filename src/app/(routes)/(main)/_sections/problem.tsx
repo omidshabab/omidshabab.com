@@ -4,33 +4,47 @@ import RegistrationForm from "@/components/registration-form";
 import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
 
+const newsletter_dialog = {
+  dialog_title: (
+    <>
+      Never Miss a <span className="text-primary">Build Report —</span>
+    </>
+  ),
+  dialog_description:
+    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
+  submit_label: "Follow Build — Now",
+};
+
 const LandingProblemSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
   return (
     <SectionWrapper>
       <div className="flex flex-col flex-1 gap-y-8 items-start">
         <div className="flex flex-col gap-y-1.5">
           <h2>
-            Every Other Platform{" "}
+            Most &quot;Building In Public&quot;{" "}
             <span className="text-primary">
-              Buries You Next to Everything Else
+              Is Just Marketing With EXTRA STEPS
             </span>
           </h2>
           <p>
-            General platforms weren&apos;t built for personal brands
-            specifically — you&apos;re competing with celebrity gossip, memes,
-            and brands with ten-person marketing teams, all fighting for the
-            same algorithm&apos;s attention. Getting found by the right person
-            — a future client, a co-founder, a mentor — ends up down to luck,
-            not design.
+            Most founder content is curated after the fact — the win gets
+            posted, the six failed attempts before it don&apos;t — That&apos;s
+            not transparency, it&apos;s a highlight reel with a
+            founder&apos;s name on it — I do this differently because
+            I&apos;ve lived the alternative: I spent years building without
+            giving anyone — not followers, not myself — an honest picture of
+            what was actually happening — I decided that stops now — Nothing
+            starts without a way to track it and report on it, every week,
+            whether the week was good or not
           </p>
         </div>
 
         <RegistrationForm
-          primary_cta="Notify Me When It Launches"
+          primary_cta="Follow Build — Now"
           cta_location="problem"
           webhookUrl={webhookUrl}
-          emailOnly
           source="website"
+          {...newsletter_dialog}
         />
       </div>
 

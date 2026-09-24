@@ -3,6 +3,17 @@
 import RegistrationForm from "@/components/registration-form";
 import SectionWrapper from "@/components/section-wrapper";
 
+const newsletter_dialog = {
+  dialog_title: (
+    <>
+      Never Miss a <span className="text-primary">Build Report —</span>
+    </>
+  ),
+  dialog_description:
+    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
+  submit_label: "Follow Build — Now",
+};
+
 const LandingSocialProofBlockNum1SectionV1 = ({
   webhookUrl,
 }: {
@@ -20,14 +31,16 @@ const LandingSocialProofBlockNum1SectionV1 = ({
           <span className="text-primary bg-primary/5">
             gets a personal brand found
           </span>
+          &nbsp;— That research is the foundation behind everything I&apos;m
+          building and reporting on here
         </div>
 
         <RegistrationForm
-          primary_cta="Notify Me When It Launches"
+          primary_cta="Follow Build — Now"
           cta_location="social-proof-campaigns"
           webhookUrl={webhookUrl}
-          emailOnly
           source="website"
+          {...newsletter_dialog}
         />
       </div>
     </SectionWrapper>

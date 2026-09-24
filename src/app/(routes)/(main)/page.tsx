@@ -5,7 +5,7 @@ import LandingProblemSectionV1 from "./_sections/problem";
 import LandingSocialProofBlockNum1SectionV1 from "./_sections/social-proof-block-num1";
 import LandingSocialProofBlockNum2SectionV1 from "./_sections/social-proof-block-num2";
 import LandingThreeDreamOutcomeBlocksSectionV1 from "./_sections/three-dream-outcome-blocks";
-import LandingWhyThisWorkshopIsDifferentSectionV1 from "./_sections/why-this-workshop-different";
+import LandingWhatIHaveBuiltSectionV1 from "./_sections/what-ive-built";
 import LandingHowItWorksSectionV1 from "./_sections/how-it-works";
 import LandingFAQSectionV1 from "./_sections/faq";
 import LandingFinalCTASectionV1 from "./_sections/final-cta";
@@ -31,9 +31,7 @@ const Page = () => {
         webhookUrl={process.env.WEBHOOK_URL}
       />
 
-      <LandingWhyThisWorkshopIsDifferentSectionV1
-        webhookUrl={process.env.WEBHOOK_URL}
-      />
+      <LandingWhatIHaveBuiltSectionV1 webhookUrl={process.env.WEBHOOK_URL} />
 
       <LandingHowItWorksSectionV1 webhookUrl={process.env.WEBHOOK_URL} />
 

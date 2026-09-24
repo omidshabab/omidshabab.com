@@ -4,6 +4,17 @@ import RegistrationForm from "@/components/registration-form";
 import SectionWrapper from "@/components/section-wrapper";
 import { FootprintsIcon } from "lucide-react";
 
+const newsletter_dialog = {
+  dialog_title: (
+    <>
+      Never Miss a <span className="text-primary">Build Report —</span>
+    </>
+  ),
+  dialog_description:
+    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
+  submit_label: "Follow Build — Now",
+};
+
 const LandingHowItWorksSectionV1 = ({
   webhookUrl,
 }: {
@@ -14,19 +25,17 @@ const LandingHowItWorksSectionV1 = ({
       <div className="flex flex-col gap-y-8 items-center">
         <div className="flex flex-col max-w-2xl gap-y-2.5 items-center">
           <h2 className="text-center">
-            From Inbox Signup{" "}
-            <span className="text-primary bg-primary/5">
-              to Your First Real Connection
-            </span>
+            The ACTUAL{" "}
+            <span className="text-primary bg-primary/5">Rhythm Behind It</span>
           </h2>
         </div>
 
         <RegistrationForm
-          primary_cta="Notify Me When It Launches"
-          cta_location="how-it-works"
+          primary_cta="Follow Build — Now"
+          cta_location="how-i-build"
           webhookUrl={webhookUrl}
-          emailOnly
           source="website"
+          {...newsletter_dialog}
         />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-x-5 gap-y-5 mt-5">
@@ -34,10 +43,12 @@ const LandingHowItWorksSectionV1 = ({
           <div className="flex flex-col col-span-1 h-min gap-y-3 rounded-3xl border border-primary/5 bg-primary/[1%] px-5 py-4.5">
             <FootprintsIcon className="text-primary" />{" "}
             <h5 className="leading-tight text-secondary">
-              <span className="text-primary bg-primary/5">Step 1 —</span> Sign Up
+              <span className="text-primary bg-primary/5">Step 1 —</span> Ship
+              First
             </h5>
             <span className="leading-8 text-secondary/80 text-[22px]">
-              Just your email — takes a few seconds.
+              I build before I report on it — the report reflects what actually
+              happened, not a plan I haven&apos;t tested yet
             </span>
           </div>
 
@@ -46,10 +57,11 @@ const LandingHowItWorksSectionV1 = ({
             <FootprintsIcon className="text-primary" />{" "}
             <h5 className="leading-tight text-secondary">
               <span className="text-primary bg-primary/5">Step 2 —</span>{" "}
-              We&apos;ll Notify You
+              Report Weekly
             </h5>
             <span className="leading-8 text-secondary/80 text-[22px]">
-              The moment it&apos;s live, you&apos;re the first to know.
+              Every week, a REAL report on what happened — numbers included,
+              wins and misses both
             </span>
           </div>
 
@@ -57,11 +69,13 @@ const LandingHowItWorksSectionV1 = ({
           <div className="flex flex-col col-span-1 h-min gap-y-3 rounded-3xl border border-primary/5 bg-primary/[1%] px-5 py-4.5">
             <FootprintsIcon className="text-primary" />{" "}
             <h5 className="leading-tight text-secondary">
-              <span className="text-primary bg-primary/5">Step 3 —</span> Create
-              Your Profile and Start Connecting
+              <span className="text-primary bg-primary/5">Step 3 —</span>{" "}
+              Adjust in Public
             </h5>
             <span className="leading-8 text-secondary/80 text-[22px]">
-              Find founders, professionals, and personal brands worth knowing.
+              When something changes based on what a week&apos;s numbers or
+              feedback show, that change goes in the next report too — not
+              quietly folded in like it was the plan all along
             </span>
           </div>
         </div>

@@ -50,12 +50,18 @@ const Header = ({ webhookUrl }: { webhookUrl?: string }) => {
           </Button>
         ) : (
           <RegistrationForm
-            primary_cta="Notify Me When It Launches"
+            primary_cta="Follow Build — Now"
             cta_location="header"
             webhookUrl={webhookUrl}
-            emailOnly
             source="website"
             triggerVariant="secondary"
+            dialog_title={
+              <>
+                Never Miss a <span className="text-primary">Build Report —</span>
+              </>
+            }
+            dialog_description="— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes"
+            submit_label="Follow Build — Now"
           />
         )}
       </div>

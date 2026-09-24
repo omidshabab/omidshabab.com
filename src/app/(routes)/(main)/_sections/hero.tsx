@@ -5,26 +5,37 @@ import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
 
 const value_props = [
-  "Connect directly with other personal brands, founders, and professionals in your field",
-  "Get discovered by the people actually looking for you, not lost in a noisy general feed",
-  "Find your next client, collaborator, mentor, or job opportunity",
+  "Weekly build-in-public reports — real numbers, not highlight reels",
+  "The actual playbook behind Dastyare Social, as it's being built, not after the fact",
+  "A founder's honest read on what's working and what isn't, published before I know which one it'll turn out to be",
 ];
+
+const newsletter_dialog = {
+  dialog_title: (
+    <>
+      Never Miss a <span className="text-primary">Build Report —</span>
+    </>
+  ),
+  dialog_description:
+    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
+  submit_label: "Follow Build — Now",
+};
 
 const LandingHeroSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
   return (
     <SectionWrapper className="md:pt-0 border-0">
       <div className="flex flex-col flex-1 gap-y-8">
         <div className="flex flex-col gap-y-1.5">
-          <p className="text-[20px]">COMING SOON</p>
           <h2>
-            Connect With Other Personal Brands{" "}
+            I&apos;m Building Dastyare Social in Public —{" "}
             <span className="text-primary">
-              — Founders, Professionals, Anyone Building a Name for Themselves
+              Here&apos;s What That ACTUALLY Looks Like
             </span>
           </h2>
           <p>
-            Stop getting lost in a feed built for everyone except you. No more
-            networking that goes nowhere.
+            Stop watching founders talk about building — Start watching one
+            actually do it — the real numbers, the real mistakes, the decisions
+            made in real time
           </p>
           <div className="flex flex-col gap-y-1">
             {value_props.map((value, index) => (
@@ -33,17 +44,17 @@ const LandingHeroSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
           </div>
         </div>
 
-        <div className="flex flex-col gap-y-2.5" id="notify">
+        <div className="flex flex-col gap-y-2.5 items-start">
           <RegistrationForm
-            primary_cta="Notify Me When It Launches"
+            primary_cta="Follow Build — Now"
             cta_location="hero"
             webhookUrl={webhookUrl}
-            emailOnly
             source="website"
+            {...newsletter_dialog}
           />
 
           <div className="text-[18px] opacity-80 leading-6.5">
-            Just your email. We&apos;ll let you know the moment it&apos;s live.
+            No spam — just the weekly build-in-public report
           </div>
         </div>
       </div>
