@@ -7,6 +7,7 @@ import { Input } from "@/components/input";
 import { capture, captureException, identify } from "@/lib/posthog";
 import { cn } from "@/lib/utils";
 import { useRouter, usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import type { ReactNode } from "react";
 
@@ -29,17 +30,17 @@ const validateName = (
   const sanitized = sanitizeText(value);
 
   if (!sanitized) {
-    return { ok: false, message: "Please Enter Your Name" };
+    return { ok: false, message: "name_required" };
   }
 
   if (containsSuspiciousContent(sanitized)) {
-    return { ok: false, message: "Please Use Plain Text in Your Name" };
+    return { ok: false, message: "name_plain_text" };
   }
 
   const parts = sanitized.split(/\s+/).filter(Boolean);
 
   if (parts.length < 2) {
-    return { ok: false, message: "Please Enter Your First and Last Name" };
+    return { ok: false, message: "name_full" };
   }
 
   return {
@@ -56,17 +57,17 @@ const validateEmail = (
   const sanitized = sanitizeText(value).toLowerCase();
 
   if (!sanitized) {
-    return { ok: false, message: "Please enter your email address." };
+    return { ok: false, message: "email_required" };
   }
 
   if (containsSuspiciousContent(sanitized)) {
-    return { ok: false, message: "Please use a valid email address." };
+    return { ok: false, message: "email_plain_text" };
   }
 
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
 
   if (!emailRegex.test(sanitized)) {
-    return { ok: false, message: "Please enter a valid email address." };
+    return { ok: false, message: "email_invalid" };
   }
 
   return { ok: true, sanitized };
@@ -82,13 +83,13 @@ const validatePhone = (
   }
 
   if (containsSuspiciousContent(sanitized)) {
-    return { ok: false, message: "Please enter a valid phone number." };
+    return { ok: false, message: "phone_invalid" };
   }
 
   const phoneRegex = /^[+()\d\s-]{4,20}$/;
 
   if (!phoneRegex.test(sanitized)) {
-    return { ok: false, message: "Please enter a valid phone number." };
+    return { ok: false, message: "phone_invalid" };
   }
 
   return { ok: true, sanitized };
@@ -103,8 +104,8 @@ const RegistrationForm = ({
   triggerVariant = "primary",
   dialog_title,
   dialog_description,
-  continue_label = "continue —",
-  submit_label = "Save My Seat — Now",
+  continue_label,
+  submit_label,
 }: {
   primary_cta: string;
   cta_location?: string;
@@ -117,6 +118,9 @@ const RegistrationForm = ({
   continue_label?: string;
   submit_label?: string;
 }) => {
+  const t = useTranslations("registration_form");
+  const tCta = useTranslations("cta");
+
   const router = useRouter();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -163,7 +167,7 @@ const RegistrationForm = ({
         reason: "name",
         stage: "continue",
       });
-      setError(nameValidation.message);
+      setError(t(`errors.${nameValidation.message}`));
       return;
     }
 
@@ -173,7 +177,7 @@ const RegistrationForm = ({
         reason: "email",
         stage: "continue",
       });
-      setError(emailValidation.message);
+      setError(t(`errors.${emailValidation.message}`));
       return;
     }
 
@@ -203,7 +207,7 @@ const RegistrationForm = ({
         reason: "name",
         stage: "submit",
       });
-      setError(nameValidation.message);
+      setError(t(`errors.${nameValidation.message}`));
       return;
     }
 
@@ -213,7 +217,7 @@ const RegistrationForm = ({
         reason: "email",
         stage: "submit",
       });
-      setError(emailValidation.message);
+      setError(t(`errors.${emailValidation.message}`));
       return;
     }
 
@@ -225,13 +229,13 @@ const RegistrationForm = ({
         reason: "phone",
         stage: "submit",
       });
-      setError(phoneValidation.message);
+      setError(t(`errors.${phoneValidation.message}`));
       return;
     }
 
     if (!webhookUrl) {
       capture("registration_form_webhook_missing");
-      setError("The registration webhook URL is not configured.");
+      setError(t("errors.webhook_missing"));
       return;
     }
 
@@ -301,9 +305,7 @@ const RegistrationForm = ({
         cta_location,
       });
       setError(
-        emailOnly
-          ? "We could not save your email right now. Please try again."
-          : "We could not save your seat right now. Please try again.",
+        emailOnly ? t("errors.submit_email") : t("errors.submit_seat"),
       );
     } finally {
       setLoading(false);
@@ -344,11 +346,14 @@ const RegistrationForm = ({
             {emailOnly ? (
               <>
                 <div className="text-[25px] leading-8">
-                  Notify Me <span className="text-primary">When It Launches</span>
+                  {t.rich("email_only_title", {
+                    accent: (chunks) => (
+                      <span className="text-primary">{chunks}</span>
+                    ),
+                  })}
                 </div>
                 <div className="text-[20px] opacity-80">
-                  — just your email. We&apos;ll let you know the moment
-                  it&apos;s live
+                  {t("email_only_description")}
                 </div>
               </>
             ) : (
@@ -379,13 +384,13 @@ const RegistrationForm = ({
           >
             {!emailOnly && (
               <Field className="flex flex-col gap-y-0.5">
-                <div className="select-none pl-5 text-sm tracking-[-0.8px] text-secondary/60">
-                  name —
+                <div className="select-none ps-5 text-sm tracking-[-0.8px] text-secondary/60">
+                  {t("fields.name")}
                 </div>
                 <Input
                   id="fieldgroup-name"
                   type="text"
-                  placeholder="Omid Shabab"
+                  placeholder={t("placeholders.name")}
                   value={name}
                   onChange={(e) => set_name(e.target.value)}
                   onKeyDown={handleKeyDown}
@@ -398,14 +403,14 @@ const RegistrationForm = ({
             )}
 
             <Field className="flex flex-col gap-y-0.5">
-              <div className="select-none pl-5 text-sm tracking-[-0.8px] text-secondary/60">
-                email address —
+              <div className="select-none ps-5 text-sm tracking-[-0.8px] text-secondary/60">
+                {t("fields.email")}
               </div>
               <Input
                 id="fieldgroup-email"
                 type="email"
                 inputMode="email"
-                placeholder="hey@omidshabab.com"
+                placeholder={t("placeholders.email")}
                 value={email}
                 onChange={(e) => set_email(e.target.value)}
                 onKeyDown={handleKeyDown}
@@ -423,14 +428,14 @@ const RegistrationForm = ({
               `}
             >
               <Field className="flex flex-col gap-y-0.5">
-                <div className="select-none pl-5 text-sm tracking-[-0.8px] text-secondary/60">
-                  phone (optional) —
+                <div className="select-none ps-5 text-sm tracking-[-0.8px] text-secondary/60">
+                  {t("fields.phone")}
                 </div>
                 <Input
                   id="fieldgroup-phone"
                   type="tel"
                   inputMode="tel"
-                  placeholder="+1 ***"
+                  placeholder={t("placeholders.phone")}
                   value={phone}
                   onChange={(e) => set_phone(e.target.value)}
                   onKeyDown={handleKeyDown}
@@ -442,7 +447,7 @@ const RegistrationForm = ({
             </div>
 
             {error && (
-              <div className="text-sm tracking-[-0.8px] text-primary pl-5 -mt-2">
+              <div className="text-sm tracking-[-0.8px] text-primary ps-5 -mt-2">
                 {error}
               </div>
             )}
@@ -463,13 +468,13 @@ const RegistrationForm = ({
               >
                 {emailOnly
                   ? loading
-                    ? "sending —"
+                    ? t("sending")
                     : succeeded
-                      ? "You're on the list —"
-                      : "Notify Me When It Launches"
+                      ? t("on_list")
+                      : t("notify")
                   : show_phone_input
-                    ? submit_label
-                    : continue_label}
+                    ? (submit_label ?? t("submit"))
+                    : (continue_label ?? t("continue"))}
               </Button>
             </Field>
           </FieldGroup>

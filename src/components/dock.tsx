@@ -171,7 +171,10 @@ const Dock = () => {
                     className="aspect-square"
                   />
                 ) : (
-                  <span className="whitespace-nowrap text-xs">
+                  <span
+                    className="whitespace-nowrap text-xs"
+                    dir={item.external ? "ltr" : undefined}
+                  >
                     {item.label}
                   </span>
                 )}

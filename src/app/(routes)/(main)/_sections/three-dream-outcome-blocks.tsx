@@ -1,53 +1,28 @@
 "use client";
 
-import RegistrationForm from "@/components/registration-form";
+import NewsletterForm from "@/components/newsletter-form";
 import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
-
-const newsletter_dialog = {
-  dialog_title: (
-    <>
-      Never Miss a <span className="text-primary">Build Report —</span>
-    </>
-  ),
-  dialog_description:
-    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
-  submit_label: "Follow Build — Now",
-};
-
-const formProps = {
-  primary_cta: "Follow Build — Now",
-  source: "website",
-  ...newsletter_dialog,
-};
+import { useTranslations } from "next-intl";
 
 const LandingThreeDreamOutcomeBlocksSectionV1 = ({
   webhookUrl,
 }: {
   webhookUrl?: string;
 }) => {
+  const t = useTranslations("outcomes");
+
   return (
     <>
       <SectionWrapper className="md:flex-row-reverse">
         <div className="flex flex-col flex-1 gap-y-8 items-start">
           <div className="flex flex-col gap-y-1.5">
-            <p className="text-[20px]">
-              See the Actual Decisions, Not Just the Outcomes
-            </p>
-            <h2>Every Major Call, Explained as It&apos;s Made</h2>
-            <p>
-              Example: I split the Website Template out as its own standalone
-              offer, separate from the full Personal Brand Launch Package,
-              instead of only selling the bundle — That kind of call — and the
-              reasoning behind it — is exactly what shows up here as it happens
-            </p>
+            <p className="text-[20px]">{t("block1.eyebrow")}</p>
+            <h2>{t("block1.title")}</h2>
+            <p>{t("block1.body")}</p>
           </div>
 
-          <RegistrationForm
-            {...formProps}
-            cta_location="value-block-1"
-            webhookUrl={webhookUrl}
-          />
+          <NewsletterForm cta_location="value-block-1" webhookUrl={webhookUrl} />
         </div>
 
         <div
@@ -58,7 +33,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
             width={896}
             height={1200}
             src="/images/sections/home-value-1.webp"
-            alt="Connect with founders, professionals, and personal brands"
+            alt={t("block1.image_alt")}
             className="px-1 py-1 aspect-3/4 object-cover"
           />
         </div>
@@ -67,23 +42,12 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
       <SectionWrapper>
         <div className="flex flex-col flex-1 gap-y-8 items-start">
           <div className="flex flex-col gap-y-1.5">
-            <p className="text-[20px]">
-              A REAL Weekly Rhythm, Not a One-Off Post
-            </p>
-            <h2>Weekly Build-In-Public Reports</h2>
-            <p>
-              Every week, a REAL report — what shipped, what didn&apos;t, what
-              the numbers actually said — Dual purpose: it holds me accountable,
-              and it gives you an unfiltered read on what building this
-              actually looks like
-            </p>
+            <p className="text-[20px]">{t("block2.eyebrow")}</p>
+            <h2>{t("block2.title")}</h2>
+            <p>{t("block2.body")}</p>
           </div>
 
-          <RegistrationForm
-            {...formProps}
-            cta_location="value-block-2"
-            webhookUrl={webhookUrl}
-          />
+          <NewsletterForm cta_location="value-block-2" webhookUrl={webhookUrl} />
         </div>
 
         <div
@@ -94,7 +58,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
             width={896}
             height={1200}
             src="/images/sections/home-value-2.webp"
-            alt="Discovery that gets personal brands found on Google and AI search"
+            alt={t("block2.image_alt")}
             className="px-1 py-1 aspect-3/4 object-cover"
           />
         </div>
@@ -103,24 +67,12 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
       <SectionWrapper className="md:flex-row-reverse">
         <div className="flex flex-col flex-1 gap-y-8 items-start">
           <div className="flex flex-col gap-y-1.5">
-            <p className="text-[20px]">
-              A Founder&apos;s Perspective You Can Actually Use
-            </p>
-            <h2>Not Just My Story — A Playbook</h2>
-            <p>
-              Building the product and building the personal brand around it
-              aren&apos;t two separate jobs — I&apos;m doing both at once, on
-              purpose, so they compound instead of competing for my attention —
-              Following this means watching that actually work (or not) in real
-              time, not reading a framework about it after the fact
-            </p>
+            <p className="text-[20px]">{t("block3.eyebrow")}</p>
+            <h2>{t("block3.title")}</h2>
+            <p>{t("block3.body")}</p>
           </div>
 
-          <RegistrationForm
-            {...formProps}
-            cta_location="value-block-3"
-            webhookUrl={webhookUrl}
-          />
+          <NewsletterForm cta_location="value-block-3" webhookUrl={webhookUrl} />
         </div>
 
         <div
@@ -131,7 +83,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
             width={896}
             height={1200}
             src="/images/sections/home-value-3.webp"
-            alt="Turn connections into clients, collaborators, and opportunities"
+            alt={t("block3.image_alt")}
             className="px-1 py-1 aspect-3/4 object-cover"
           />
         </div>

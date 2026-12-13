@@ -2,14 +2,17 @@
 
 import Link from "next/link";
 import SectionWrapper from "./section-wrapper";
+import { useTranslations } from "next-intl";
 
 const Footer = () => {
+  const t = useTranslations("footer");
+
   return (
     <SectionWrapper className="text-center select-none justify-center md:items-center md:pt-10 md:pb-10">
       <div className="flex flex-col gap-y-3.5">
         <div className="flex flex-col md:flex-row gap-x-5 items-center justify-center">
           <p className="flex flex-wrap justify-center items-center md:flex-row">
-            copyright&nbsp;<span className="text-[20px]">@</span>&nbsp;
+            {t("copyright")}&nbsp;<span className="text-[20px]">@</span>&nbsp;
             <Link
               target="_blank"
               rel="noopener noreferrer"
@@ -77,21 +80,7 @@ const Footer = () => {
             </Link>
           </div>
         </div>
-        <p className="text-lg text-secondary/60">
-          This website is operated by Omid Shabab ("Company," "we," or "us"). By
-          using this Website, you agree to comply with this Disclaimer and our
-          Terms of Use. The material provided is for educational and
-          informational purposes only and is not a substitute for professional
-          advice. No guarantees or warranties are made regarding the Website’s
-          performance or the accuracy of its content. Use of this Website does
-          not establish a professional-client relationship. We are not liable
-          for any damages resulting from the use of this Website. Please consult
-          a professional for advice tailored to your specific situation. ​We
-          strive to accurately represent our programmes, but there is no
-          guarantee of earning money using the techniques and ideas in these
-          materials. Your results may vary and depend on numerous factors beyond
-          our control. Past results do not guarantee future outcomes.
-        </p>
+        <p className="text-lg text-secondary/60">{t("disclaimer")}</p>
       </div>
     </SectionWrapper>
   );

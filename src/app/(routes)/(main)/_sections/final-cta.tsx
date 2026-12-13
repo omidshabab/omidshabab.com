@@ -1,43 +1,27 @@
 "use client";
 
-import RegistrationForm from "@/components/registration-form";
+import NewsletterForm from "@/components/newsletter-form";
 import SectionWrapper from "@/components/section-wrapper";
-
-const newsletter_dialog = {
-  dialog_title: (
-    <>
-      Never Miss a <span className="text-primary">Build Report —</span>
-    </>
-  ),
-  dialog_description:
-    "— drop your details and get the weekly build-in-public report — no spam — just real numbers and real mistakes",
-  submit_label: "Follow Build — Now",
-};
+import { useTranslations } from "next-intl";
 
 const LandingFinalCTASectionV1 = ({
   webhookUrl,
 }: {
   webhookUrl?: string;
 }) => {
+  const t = useTranslations("final_cta");
+
   return (
     <SectionWrapper className="justify-center items-center">
       <div className="max-w-xl text-center pt-5 flex flex-col gap-y-2.5 items-center">
         <h3>
-          Watch a Personal Brand Company Get Built{" "}
-          <span className="text-primary">
-            by Someone ACTUALLY Building His Own
-          </span>
+          {t("title_prefix")}{" "}
+          <span className="text-primary">{t("title_highlight")}</span>
         </h3>
-        <p>Weekly Reports, Real Numbers, No Highlight Reel</p>
+        <p>{t("subtitle")}</p>
 
         <div className="pt-5">
-          <RegistrationForm
-            primary_cta="Follow Build — Now"
-            cta_location="final-cta"
-            webhookUrl={webhookUrl}
-            source="website"
-            {...newsletter_dialog}
-          />
+          <NewsletterForm cta_location="final-cta" webhookUrl={webhookUrl} />
         </div>
       </div>
     </SectionWrapper>

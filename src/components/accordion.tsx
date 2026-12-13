@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { ChevronDownIcon, ChevronUpIcon, CircleDashedIcon } from "lucide-react";
+import { ChevronDownIcon, CircleDashedIcon } from "lucide-react";
 import { Accordion as AccordionPrimitive } from "radix-ui";
 
 import { cn } from "@/lib/utils";
@@ -42,7 +42,7 @@ function AccordionTrigger({
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(
-          "group/accordion-trigger relative flex flex-1 gap-x-1.5 items-center justify-between px-2.5 py-1.5 data-[state=open]:text-primary data-[state=open]:bg-primary/5 data-[state=open]:border-primary/10 cursor-pointer hover:bg-primary/5 rounded-xl bg-primary/[1%] border border-primary/5 text-left text-secondary transition-all duration-100 outline-none focus-visible:border-ring focus-visible:ring-0 focus-visible:ring-ring/50 focus-visible:after:border-primary/5 disabled:pointer-events-none disabled:opacity-50 **:data-[slot=accordion-trigger-icon]:ml-auto **:data-[slot=accordion-trigger-icon]:size-4 **:data-[slot=accordion-trigger-icon]:text-muted-foreground",
+          "group/accordion-trigger relative flex flex-1 gap-x-1.5 items-center justify-between px-2.5 py-1.5 data-[state=open]:text-primary data-[state=open]:bg-primary/5 data-[state=open]:border-primary/10 cursor-pointer hover:bg-primary/5 rounded-xl bg-primary/[1%] border border-primary/5 text-start text-secondary transition-all duration-200 ease-out outline-none focus-visible:border-ring focus-visible:ring-0 focus-visible:ring-ring/50 focus-visible:after:border-primary/5 disabled:pointer-events-none disabled:opacity-50 **:data-[slot=accordion-trigger-icon]:ms-auto **:data-[slot=accordion-trigger-icon]:size-4 **:data-[slot=accordion-trigger-icon]:text-muted-foreground",
           className,
         )}
         {...props}
@@ -51,11 +51,7 @@ function AccordionTrigger({
         <div className="flex-1 text-[20px]">{children}</div>
         <ChevronDownIcon
           data-slot="accordion-trigger-icon"
-          className="pointer-events-none shrink-0 group-aria-expanded/accordion-trigger:hidden"
-        />
-        <ChevronUpIcon
-          data-slot="accordion-trigger-icon"
-          className="pointer-events-none hidden shrink-0 group-aria-expanded/accordion-trigger:inline"
+          className="pointer-events-none shrink-0 transition-transform duration-300 ease-out group-aria-expanded/accordion-trigger:rotate-180"
         />
       </AccordionPrimitive.Trigger>
     </AccordionPrimitive.Header>

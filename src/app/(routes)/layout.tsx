@@ -12,10 +12,11 @@ export default async function layout({
   children: React.ReactNode;
 }) {
   const cookieStore = await cookies();
-  const initialConsent = cookieStore.get(CONSENT_COOKIE_NAME)?.value as
-    | "granted"
-    | "denied"
-    | undefined;
+  const consentCookie = cookieStore.get(CONSENT_COOKIE_NAME)?.value;
+  const initialConsent =
+    consentCookie === "granted" || consentCookie === "denied"
+      ? consentCookie
+      : undefined;
 
   return (
     <PostHogProvider>

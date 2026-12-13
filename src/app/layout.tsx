@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/globals.css";
 import { cn } from "@/lib/utils";
-import { LangDir, LangFont, pally } from "@/lib/fonts";
+import { LangBodyClass, LangDir, LangFont } from "@/lib/fonts";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
 
@@ -35,7 +35,7 @@ export default async function RootLayout({
 
   return (
     <html lang={locale} dir={dir}>
-      <body className={cn(font, "antialiased tracking-tighter")}>
+      <body className={cn(font, LangBodyClass(locale))}>
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>
