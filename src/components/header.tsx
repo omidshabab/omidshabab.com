@@ -19,7 +19,7 @@ const Header = ({ webhookUrl }: { webhookUrl?: string }) => {
   const locale = useLocale();
 
   return (
-    <div className="sticky top-0 backdrop-blur-xl flex gap-x-2.5 bg-primary/[1%] border-b border-primary/10 px-5 pt-5 select-none z-50">
+    <div className="liquid-glass sticky top-0 flex gap-x-2.5 px-5 pt-5 select-none z-50">
       <Link
         href={routes.default}
         className="flex shrink-0 items-center gap-x-2.5 pb-2.5 cursor-pointer"

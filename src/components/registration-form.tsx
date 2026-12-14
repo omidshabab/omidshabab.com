@@ -341,7 +341,7 @@ const RegistrationForm = ({
         </div>
       </DialogTrigger>
       <DialogContent>
-        <div className="flex flex-col justify-center items-center gap-y-2.5 py-6 px-6 w-[350px] border border-secondary/5 rounded-3xl bg-background/50 backdrop-blur-3xl">
+        <div className="flex flex-col justify-center items-center gap-y-2.5 py-6 px-6 w-[350px] liquid-glass rounded-3xl">
           <div className="flex flex-col gap-y-2">
             {emailOnly ? (
               <>

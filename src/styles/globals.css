@@ -47,6 +47,20 @@ body,
     var(--color-primary) 10%,
     transparent
   );
+
+  /* Liquid Glass — same method as DS-CS: blurred+saturated backdrop, wash
+     gradient, translucent bg, token border, inset stroke, hover sheen. */
+  --liquid-glass-blur: 2px;
+  --liquid-glass-saturate: 180%;
+  --liquid-glass-bg: color-mix(in srgb, white 55%, transparent);
+  --liquid-glass-wash-top: color-mix(in srgb, white 65%, transparent);
+  --liquid-glass-wash-bottom: color-mix(in srgb, white 15%, transparent);
+  --liquid-glass-border-width: 1px;
+  --liquid-glass-border-color: color-mix(in srgb, var(--secondary) 5%, transparent);
+  --liquid-glass-stroke: white;
+  --liquid-glass-stroke-opacity: 60%;
+  --liquid-glass-stroke-blur: 2px;
+  --liquid-glass-sheen: color-mix(in srgb, white 70%, transparent);
 }
 
 @layer base {
@@ -161,4 +175,73 @@ html[dir="rtl"] .rtl-flip {
   [data-slot="accordion-content"] {
     animation-duration: 0.01ms !important;
   }
+}
+
+/* Liquid glass utility — copied from DS-CS (@utility), tinted only via tokens. */
+@utility liquid-glass {
+  position: relative;
+  isolation: isolate;
+
+  --liquid-glass-filter: blur(var(--liquid-glass-blur))
+    saturate(var(--liquid-glass-saturate));
+
+  background-color: var(--liquid-glass-bg);
+  background-image: linear-gradient(
+    to bottom,
+    var(--liquid-glass-wash-top),
+    var(--liquid-glass-wash-bottom)
+  );
+
+  -webkit-backdrop-filter: var(--liquid-glass-filter);
+  backdrop-filter: var(--liquid-glass-filter);
+
+  border-width: var(--liquid-glass-border-width);
+  border-color: var(--liquid-glass-border-color);
+
+  box-shadow: inset 0 0 var(--liquid-glass-stroke-blur) 0
+    color-mix(
+      in srgb,
+      var(--liquid-glass-stroke) var(--liquid-glass-stroke-opacity),
+      transparent
+    );
+
+  &.liquid-glass {
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+    backdrop-filter: var(--liquid-glass-filter);
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(
+      120% 90% at 50% -25%,
+      var(--liquid-glass-sheen),
+      transparent 65%
+    );
+    opacity: 0;
+    transition: opacity 500ms ease;
+  }
+
+  &:hover::before,
+  &:focus-visible::before {
+    opacity: 1;
+  }
+}
+
+@utility liquid-glass-dark {
+  @apply liquid-glass;
+
+  --liquid-glass-blur: 8px;
+  --liquid-glass-saturate: 140%;
+  --liquid-glass-bg: color-mix(in srgb, black 32%, transparent);
+  --liquid-glass-wash-top: color-mix(in srgb, white 22%, transparent);
+  --liquid-glass-wash-bottom: color-mix(in srgb, black 18%, transparent);
+  --liquid-glass-border-color: color-mix(in srgb, white 18%, transparent);
+  --liquid-glass-stroke: white;
+  --liquid-glass-stroke-opacity: 60%;
+  --liquid-glass-sheen: color-mix(in srgb, white 55%, transparent);
 }

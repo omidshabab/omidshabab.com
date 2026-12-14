@@ -130,7 +130,7 @@ const Dock = () => {
             >
               {/* Tooltip */}
               <span
-                className="dock-tooltip pointer-events-none absolute z-[60] -top-5.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full backdrop-blur-sm tracking-tighter border border-primary/5 px-1 text-xs"
+                className="dock-tooltip pointer-events-none absolute z-[60] -top-5.5 left-1/2 -translate-x-1/2 whitespace-nowrap liquid-glass rounded-full tracking-tighter px-1 text-xs"
                 style={{
                   opacity: 0,
                   transform: "translateX(-50%) translateY(4px)",
