@@ -37,7 +37,7 @@ const LandingHeroSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
 
       <div
         onContextMenu={(e) => e.preventDefault()}
-        className="aspect-3/4 flex-1 bg-primary/[1%] border-2 border-primary/5"
+        className="aspect-3/4 flex-1 min-w-0 bg-primary/[1%] border-2 border-primary/5"
       >
         <Image
           width={896}
@@ -45,7 +45,7 @@ const LandingHeroSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
           src="/images/sections/home-hero.webp"
           loading="eager"
           alt={t("image_alt")}
-          className="px-1 py-1 aspect-3/4 object-cover"
+          className="px-1 py-1 aspect-3/4 h-full w-full object-cover"
         />
       </div>
     </SectionWrapper>
