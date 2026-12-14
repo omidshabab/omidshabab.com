@@ -38,7 +38,7 @@ export function ConsentBanner({
   return (
     <div
       data-ph-exclude-click
-      className="fixed bottom-28 left-1/2 z-50 w-[min(92vw,420px)] -translate-x-1/2 flex flex-col gap-y-2.5 liquid-glass rounded-3xl px-5 py-4 text-secondary/90"
+      className="absolute bottom-[25px] left-1/2 z-50 w-[min(92vw,420px)] -translate-x-1/2 flex flex-col gap-y-2.5 liquid-glass rounded-3xl px-5 py-4 text-secondary/90"
     >
       <p className="text-[20px]">{t("message")}</p>
       <div className="flex gap-x-2.5 justify-end text-[16px] mt-2.5">

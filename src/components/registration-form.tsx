@@ -326,7 +326,7 @@ const RegistrationForm = ({
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogTrigger asChild>
-        <div>
+        <div className="w-fit max-w-full">
           <Button
             variant={triggerVariant}
             onClick={() =>
