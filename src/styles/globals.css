@@ -282,3 +282,18 @@ html[lang="fa"] select {
 [data-slot="accordion-trigger"][data-state="open"] [data-slot="accordion-trigger-icon"] {
   color: var(--primary);
 }
+
+/* —— Headline rags ——
+   A 36px headline sitting in a half-width column used to strand one word on
+   its last line, and a paragraph could end with a single orphan. Balance
+   evens the headline lines, pretty keeps the last line of body copy long
+   enough to read. Both fall back to normal wrapping where unsupported. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
