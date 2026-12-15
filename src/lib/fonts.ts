@@ -37,7 +37,10 @@ export const estedad = localFont({
   // The automatic metric fallback is local Arial, which claims every codepoint
   // and hijacks Persian before Estedad is reached. We supply our own pairing.
   adjustFontFallback: false,
-  declarations: [{ prop: "unicode-range", value: "U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200D, U+FB50-FDFF, U+FE70-FEFF" }],
+  // U+0020 / U+00A0 are claimed on purpose: for Persian copy the word space
+  // must come from Estedad, whose space is 0.2em. Pally's space is 0.13em and
+  // makes Persian words look glued together.
+  declarations: [{ prop: "unicode-range", value: "U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200D, U+FB50-FDFF, U+FE70-FEFF" }],
 });
 
 // FUNCTIONS

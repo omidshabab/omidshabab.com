@@ -69,6 +69,16 @@ body,
     font-family: var(--font-english), var(--font-persian), ui-sans-serif, system-ui, sans-serif;
   }
 
+  /* —— Persian stack ——
+     Estedad comes first so Persian spaces and ZWNJ are drawn by Estedad.
+     Latin letters still use Pally because Estedad only claims Arabic-script
+     ranges, so nothing changes for English words inside Persian copy.
+     Tracking and word spacing live outside this layer (see the end of the
+     file) because Tailwind's utilities layer owns tracking-tighter. */
+  html[lang="fa"] body {
+    font-family: var(--font-persian), var(--font-english), ui-sans-serif, system-ui, sans-serif;
+  }
+
   /* Enforce 500ms transition duration for all transitions by default */
   *,
   ::before,
@@ -244,4 +254,31 @@ html[dir="rtl"] .rtl-flip {
   --liquid-glass-stroke: white;
   --liquid-glass-stroke-opacity: 60%;
   --liquid-glass-sheen: color-mix(in srgb, white 55%, transparent);
+}
+
+/* —— Persian tracking ——
+   Persian copy needs a wider word space than Latin. The inherited -0.8px from
+   tracking-tighter is fine on a 40px headline but closes the space in 16-24px
+   body copy, where a space after ر/د reads as nothing. Unlayered on purpose so
+   it wins over Tailwind's utilities layer. Form controls are listed because
+   Chrome's UA sheet resets word-spacing to normal on buttons and inputs, which
+   beat inheritance and glued every button label. */
+html[lang="fa"] body {
+  letter-spacing: -0.02em;
+}
+
+html[lang="fa"] body,
+html[lang="fa"] button,
+html[lang="fa"] input,
+html[lang="fa"] textarea,
+html[lang="fa"] select {
+  word-spacing: 0.09em;
+}
+
+/* —— Open FAQ rows ——
+   The trigger paints every icon with muted-foreground through a utility that
+   outranks the open state, so an expanded row kept grey icons while its text
+   and background went primary. Unlayered rule so the open state wins. */
+[data-slot="accordion-trigger"][data-state="open"] [data-slot="accordion-trigger-icon"] {
+  color: var(--primary);
 }
