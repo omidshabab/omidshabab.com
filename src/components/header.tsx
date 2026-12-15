@@ -39,7 +39,7 @@ const Header = ({ webhookUrl }: { webhookUrl?: string }) => {
           {t("name")}
           <span className="text-sm">
             <span className="ps-1.5 pe-1.5">
-              {locale === "fa" ? "—" : "—/"}
+              {locale === "fa" ? "—" : "—"}
             </span>
             {t("role")}
           </span>
