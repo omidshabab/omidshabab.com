@@ -31,7 +31,7 @@ const Footer = () => {
               href="https://github.com/omidshabab"
               className="hover:text-primary"
             >
-              github
+              {t("socials.github")}
             </Link>
             .
             <Link
@@ -40,7 +40,7 @@ const Footer = () => {
               href="https://instagram.com/omidshabab_channel"
               className="hover:text-primary"
             >
-              instagram
+              {t("socials.instagram")}
             </Link>
             .
             <Link
@@ -49,7 +49,7 @@ const Footer = () => {
               href="https://www.tiktok.com/@omidshabab_channel"
               className="hover:text-primary"
             >
-              tiktok
+              {t("socials.tiktok")}
             </Link>
             .
             <Link
@@ -58,7 +58,7 @@ const Footer = () => {
               href="https://x.com/omidshabab_com"
               className="hover:text-primary"
             >
-              twitter
+              {t("socials.twitter")}
             </Link>
             .
             <Link
@@ -67,7 +67,7 @@ const Footer = () => {
               href="https://www.youtube.com/@omidshabab_channel"
               className="hover:text-primary"
             >
-              youtube
+              {t("socials.youtube")}
             </Link>
             .
             <Link
@@ -76,7 +76,7 @@ const Footer = () => {
               href="https://www.linkedin.com/in/omid-shabab/"
               className="hover:text-primary"
             >
-              linkedin
+              {t("socials.linkedin")}
             </Link>
           </div>
         </div>
