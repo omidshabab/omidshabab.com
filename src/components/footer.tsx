@@ -16,10 +16,10 @@ const Footer = () => {
             <Link
               target="_blank"
               rel="noopener noreferrer"
-              href="https://omidshabab.com"
+              href="https://omidshabab.vercel.app"
               className="text-primary hover:opacity-60"
             >
-              omidshabab.com
+              {t("brand")}
             </Link>
           </p>
 

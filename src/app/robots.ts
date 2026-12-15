@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { headers } from "next/headers";
 import { isIndexingEnabled } from "@/lib/seo";
 
-const BASE_URL = "https://omidshabab.com";
+const BASE_URL = "https://omidshabab.vercel.app";
 
 // AI search + training crawlers we explicitly welcome. The wildcard rule
 // below already allows them, this lists them out so the intent is visible

@@ -1,14 +1,18 @@
 import { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import React from "react";
 
-const OG_IMAGE = "https://omidshabab.com/profile-image.png";
+const OG_IMAGE = "https://omidshabab.vercel.app/profile-image.png";
 
-const person_json_ld = (description: string, job_title: string) => ({
+const person_json_ld = (
+  description: string,
+  job_title: string,
+  name: string,
+) => ({
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Omid Shabab",
-  url: "https://omidshabab.com/",
+  name,
+  url: "https://omidshabab.vercel.app/",
   image: OG_IMAGE,
   jobTitle: job_title,
   description,
@@ -24,6 +28,8 @@ const person_json_ld = (description: string, job_title: string) => ({
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("meta");
+  const locale = await getLocale();
+  const name = locale === "fa" ? "امید شباب" : "Omid Shabab";
   const title = t("title");
   const description = t("description");
 
@@ -33,13 +39,13 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     description,
     alternates: {
-      canonical: "https://omidshabab.com/",
+      canonical: "https://omidshabab.vercel.app/",
     },
     openGraph: {
       title,
       description,
-      url: "https://omidshabab.com/",
-      siteName: "Omid Shabab",
+      url: "https://omidshabab.vercel.app/",
+      siteName: name,
       type: "website",
       images: [
         {
@@ -65,12 +71,14 @@ export default async function layout({
   children: React.ReactNode;
 }) {
   const t = await getTranslations("meta");
+  const locale = await getLocale();
+  const name = locale === "fa" ? "امید شباب" : "Omid Shabab";
 
   const website_json_ld = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Omid Shabab",
-    url: "https://omidshabab.com/",
+    name,
+    url: "https://omidshabab.vercel.app/",
     description: t("description"),
   };
 
@@ -80,7 +88,7 @@ export default async function layout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
-            person_json_ld(t("description"), t("job_title")),
+            person_json_ld(t("description"), t("job_title"), name),
           ),
         }}
       />

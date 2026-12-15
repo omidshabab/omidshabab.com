@@ -37,7 +37,7 @@ const LandingFAQSectionV1 = () => {
           <p className="text-[18px]">{t("contact.body")}</p>
 
           <div className="pt-5">
-            <Link href="mailto:hey@omidshabab.com">
+            <Link href="mailto:omidshabab.founder@gmail.com">
               <Button variant="secondary" className="text-[18px] px-3.5 border">
                 {t("contact.email_cta")}
               </Button>

@@ -140,14 +140,14 @@
       },
       "q6": {
         "question": "Can I Reach Out Directly?",
-        "answer": "Yes — drop me an email at hey@omidshabab.com — I read everything"
+        "answer": "Yes — drop me an email at omidshabab.founder@gmail.com — I read everything"
       }
     },
     "contact": {
       "title_prefix": "Still Have",
       "title_highlight": "Questions? —",
       "body": "Can't find what you're looking for — Reach out directly — I read everything",
-      "email_cta": "hey@omidshabab.com —"
+      "email_cta": "omidshabab.founder@gmail.com —"
     }
   },
   "final_cta": {
@@ -157,7 +157,8 @@
   },
   "footer": {
     "copyright": "copyright",
-    "disclaimer": "This website is operated by Omid Shabab (\"Company,\" \"we,\" or \"us\"). By using this Website, you agree to comply with this Disclaimer and our Terms of Use. The material provided is for educational and informational purposes only and is not a substitute for professional advice. No guarantees or warranties are made regarding the Website’s performance or the accuracy of its content. Use of this Website does not establish a professional—client relationship. We are not liable for any damages resulting from the use of this Website. Please consult a professional for advice tailored to your specific situation. We strive to accurately represent our programmes, but there is no guarantee of earning money using the techniques and ideas in these materials. Your results may vary and depend on numerous factors beyond our control. Past results do not guarantee future outcomes."
+    "disclaimer": "This website is operated by Omid Shabab (\"Company,\" \"we,\" or \"us\"). By using this Website, you agree to comply with this Disclaimer and our Terms of Use. The material provided is for educational and informational purposes only and is not a substitute for professional advice. No guarantees or warranties are made regarding the Website’s performance or the accuracy of its content. Use of this Website does not establish a professional—client relationship. We are not liable for any damages resulting from the use of this Website. Please consult a professional for advice tailored to your specific situation. We strive to accurately represent our programmes, but there is no guarantee of earning money using the techniques and ideas in these materials. Your results may vary and depend on numerous factors beyond our control. Past results do not guarantee future outcomes.",
+    "brand": "Omid Shabab"
   },
   "consent": {
     "message": "We use analytics cookies to understand how visitors use this site and improve it",
@@ -176,7 +177,7 @@
     },
     "placeholders": {
       "name": "Omid Shabab",
-      "email": "hey@omidshabab.com",
+      "email": "omidshabab.founder@gmail.com",
       "phone": "+1 ***"
     },
     "continue": "continue —",

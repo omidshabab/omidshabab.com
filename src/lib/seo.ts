@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { routes } from "@/config/routes";
 
-const PRODUCTION_HOSTS = new Set([
-  "omidshabab.com",
-  "www.omidshabab.com",
-]);
+const PRODUCTION_HOSTS = new Set(["omidshabab.vercel.app"]);
 
 export function normalizeHost(host: string): string {
   return host.trim().toLowerCase().split(":")[0];

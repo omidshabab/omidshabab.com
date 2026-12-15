@@ -1,4 +1,4 @@
-# omidshabab.com
+# Omid Shabab
 
 > Weekly build-in-public reports on building Dastyare Social — real numbers, real decisions, no highlight reel.
 
@@ -9,14 +9,14 @@ and an honest read on what is working and what is not.
 
 ## Pages
 
-- [Home](https://omidshabab.com/): Build-in-public homepage — headline,
+- [Home](https://omidshabab.vercel.app/): Build-in-public homepage — headline,
   value props, problem, benefit blocks, launch timeline, FAQ, newsletter signup.
 
 ## Newsletter
 
 - Topic: weekly build-in-public report (shipped work, misses, real numbers).
 - Signup: name (optional) + email (required) via the on-page form.
-- Contact: hey@omidshabab.com
+- Contact: omidshabab.founder@gmail.com
 
 ## Social profiles
 
@@ -29,6 +29,6 @@ and an honest read on what is working and what is not.
 
 ## Brand assets
 
-- Profile image: https://omidshabab.com/profile-image.png
-- Favicon: https://omidshabab.com/favicon.ico
-- App icon: https://omidshabab.com/icon.png
+- Profile image: https://omidshabab.vercel.app/profile-image.png
+- Favicon: https://omidshabab.vercel.app/favicon.ico
+- App icon: https://omidshabab.vercel.app/icon.png
