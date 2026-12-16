@@ -2,7 +2,7 @@
 
 > Founder building Lisa AI — a big intelligence that calls a bench of specialist agents and carries the work to a decision. Weekly build-in-public notes.
 
-Omid Shabab is a self-taught builder and founder. He is currently working on Lisa AI (Big Agent) and its fifteen specialist agents, each with an avatar and a role, built to connect to harnesses, software and environments and do real business work. Lisa AI is not published yet; it is being built in public.
+Omid Shabab is a builder and founder. He is currently working on Lisa AI (Big Agent) and its fifteen specialist agents, each with an avatar and a role, built to connect to harnesses, software and environments and do real business work. Lisa AI is not published yet; it is being built in public.
 
 ## Pages
 

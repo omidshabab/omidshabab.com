@@ -38,7 +38,7 @@
     "image_alt": "Comic of Omid Shabab and Lisa AI"
   },
   "trust_line": {
-    "prefix": "Self—taught — founder first, product manager second —",
+    "prefix": "A builder at heart — founder first, product manager second —",
     "highlight": "Right now I'm working only on Lisa AI and its specialist agents"
   },
   "building": {
@@ -139,7 +139,7 @@
     }
   },
   "audience": {
-    "heading_prefix": "Who this site is for —",
+    "heading_prefix": "Who this is for —",
     "heading_highlight": "for anyone who wants to see exactly what I'm building",
     "items": {
       "founders": {
