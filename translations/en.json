@@ -158,8 +158,8 @@
   },
   "timeline": {
     "title_prefix": "Building in Public —",
-    "title_highlight": "Starting Today",
-    "intro": "Started building Lisa AI and its specialist agents today — every week I write what got built, what broke and what was decided",
+    "title_highlight": "From the First Line",
+    "intro": "Lisa AI and its specialist agents have been written down here since the first line — every week I write what got built, what broke and what was decided",
     "items": {
       "item1": {
         "date": "December 16, 2026",
@@ -227,7 +227,7 @@
   },
   "final_cta": {
     "title_prefix": "Watch Lisa AI Get Built —",
-    "title_highlight": "Starting This Week",
+    "title_highlight": "Step by Step",
     "subtitle": "Leave your email — a short email every week on what I built, what broke and what I decided — plus a fuller report every month"
   },
   "footer": {
