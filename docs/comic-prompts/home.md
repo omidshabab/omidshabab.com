@@ -1,127 +1,160 @@
 # Comic Image Prompts: Website Home
 
-5 images: hero, problem and three value blocks. No Meet the Host or Final CTA slot on this page.
+5 section images: hero, what I'm building, outcome block 1, outcome block 2, outcome block 3. No image slot on the trust line, agents bench, audience, timeline, how it works, FAQ or final CTA.
 
-Reference images were NOT attached when this file was written. Attach Omid's face reference with every prompt; the Founder uses the written description below until her locked reference image exists.
+English dialogue is the English rendering of the approved Persian lines in `comic-dialogues-fa.md` → «وب‌سایت — صفحه اصلی». The same panel layouts are reused for the Persian `.fa` versions with the Persian bubbles.
 
-Ratio: each prompt states its own
+Reference images were NOT attached when this file was written. Attach Omid's face reference with every prompt; the Founder uses the written description below until her locked reference image exists. Lisa AI is never drawn as a character — she lives in the speech bubbles only.
 
-## 1. Hero
-**Setting:** rooftop studio with a camera on a tripod
+The bubbles carry no launch date, price, duration, customer count or "not published yet" status, so the images stay truthful after launch. Panel counts (4 / 5 / 3 / 4 / 5) and bubble counts (4 / 5 / 4 / 6 / 6) vary across the page.
+
+---
+
+## 1. Hero — 4 panels — pattern: question-first
+
+**Setting:** rooftop terrace at sunset, low wall, city skyline behind
 **Layout:** wide panel on top with stacked panels beneath
-**Pattern:** news-first
-**Ratio:** 3:4 page image (588 x 784)
-
-**Panels:** Panel 1 (Wide): the Builder near a camera on a tripod, the Founder arriving with a laptop Panel 2 (Medium): she sets the laptop down Panel 3 (Close-up): her, curious Panel 4 (Medium): he turns the screen to show three connected boxes Panel 5 (Close-up): her, connecting it
-
-**Dialogue:**
-> "So what do you actually do all day?" / "I build agents, break them, and show the breaking." / "And people watch that?" / "People learn from that. Watching a clean demo teaches nothing."
-
-**Prompt:**
-> Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
-
-CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
-
-CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
-
-RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
-
-> A 5-panel comic page, wide panel on top with stacked panels beneath. Panel 1 (Wide): the Builder near a camera on a tripod, the Founder arriving with a laptop Panel 2 (Medium): she sets the laptop down Panel 3 (Close-up): her, curious Panel 4 (Medium): he turns the screen to show three connected boxes Panel 5 (Close-up): her, connecting it Speech bubbles, reading left to right in a zigzag: "So what do you actually do all day?" / "I build agents, break them, and show the breaking." / "And people watch that?" / "People learn from that. Watching a clean demo teaches nothing."
-
----
-
-## 2. Problem
-**Setting:** cafe, mid-morning
-**Layout:** jagged diagonal tear splitting the page
-**Pattern:** complaint-first
-**Ratio:** 3:4 page image (588 x 784)
-
-**Panels:** Panel 1 (Medium): the Founder across from the Builder, laptop shut Panel 2 (Close-up): her, frustrated Panel 3 (Medium): he listens, hands still Panel 4 (Close-up): her, realizing
-
-**Dialogue:**
-> "Everyone online is shipping agents. I'm stuck at the setup." / "What did you try first?" / "Six frameworks and zero finished things." / "Then the problem isn't the framework." / "No. It's that I never picked one thing to finish."
-
-**Prompt:**
-> Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
-
-CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
-
-CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
-
-RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
-
-> A 4-panel comic page, jagged diagonal tear splitting the page. Panel 1 (Medium): the Founder across from the Builder, laptop shut Panel 2 (Close-up): her, frustrated Panel 3 (Medium): he listens, hands still Panel 4 (Close-up): her, realizing Speech bubbles, reading left to right in a zigzag: "Everyone online is shipping agents. I'm stuck at the setup." / "What did you try first?" / "Six frameworks and zero finished things." / "Then the problem isn't the framework." / "No. It's that I never picked one thing to finish."
-
----
-
-## 3. Value block 1 — Build
-**Setting:** workshop bench with two stools
-**Layout:** irregular mosaic with one tall panel
 **Pattern:** question-first
-**Ratio:** 3:4 page image (588 x 784)
+**Ratio:** 3:4 portrait page image (896 x 1200)
+**Emotional turn:** curiosity, to complete conviction
 
-**Panels:** Panel 1 (Tall, wide): two stools and two laptops between them, one shared screen Panel 2 (Medium): he asks, she types Panel 3 (Close-up): her, stuck Panel 4 (Medium): he points at one line, she exhales
+**Panels:**
+1. (Wide) rooftop terrace at sunset, the city skyline behind the low wall — the Builder leaning on the wall, the Founder walking up beside him, two cups resting on the wall
+2. (Medium) him, looking out at the city, one hand gesturing down toward the life below
+3. (Close-up) her, squinting, testing him
+4. (Close-up) him, steady, completely sure
 
 **Dialogue:**
-> "What does it need to do before anything else?" / "Read one document and answer from it." / "Then delete everything else from your plan." / "That's... less terrifying than I expected."
+> "What do you build here?" / "Agents. The kind that don't just work in a demo." / "Will it hold up in production?" / "It has to. Or it's not an agent. It's Lisa AI — the Big Agent."
 
 **Prompt:**
 > Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
-
-CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
-
-CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
-
-RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
-
-> A 4-panel comic page, irregular mosaic with one tall panel. Panel 1 (Tall, wide): two stools and two laptops between them, one shared screen Panel 2 (Medium): he asks, she types Panel 3 (Close-up): her, stuck Panel 4 (Medium): he points at one line, she exhales Speech bubbles, reading left to right in a zigzag: "What does it need to do before anything else?" / "Read one document and answer from it." / "Then delete everything else from your plan." / "That's... less terrifying than I expected."
+>
+> CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
+>
+> CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
+>
+> RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
+>
+> Aspect ratio 3:4 portrait. A 4-panel comic page, wide panel on top with stacked panels beneath. Panel 1 (Wide): rooftop terrace at sunset, the city skyline behind the low wall — the Builder leaning on the wall, the Founder walking up beside him, two cups resting on the wall Panel 2 (Medium): him, looking out at the city, one hand gesturing down toward the life below Panel 3 (Close-up): her, squinting, testing him Panel 4 (Close-up): him, steady, completely sure. Speech bubbles, English text only, reading left to right in a zigzag: "What do you build here?" / "Agents. The kind that don't just work in a demo." / "Will it hold up in production?" / "It has to. Or it's not an agent. It's Lisa AI — the Big Agent."
 
 ---
 
-## 4. Value block 2 — Engineer
-**Setting:** office hallway at night
-**Layout:** overlapping, slightly rotated playing-card panels
+## 2. What I'm Building — 5 panels — pattern: news-first
+
+**Setting:** small maker studio after dark, one workbench, one bright monitor, shelves of parts
+**Layout:** irregular mosaic with one tall panel
+**Pattern:** news-first
+**Ratio:** 3:4 portrait page image (896 x 1200)
+**Emotional turn:** a guarded "that's all?", to wanting a front-row seat
+
+**Panels:**
+1. (Tall, Wide) the studio at night — the Builder standing at the workbench with one bright monitor and shelves of parts behind him, the Founder leaning in the doorway with her coat still on
+2. (Medium) him, turning halfway, one hand resting on the bench
+3. (Close-up) her, one eyebrow up, arms just starting to cross
+4. (Medium) him, calm, raising one finger as he counts the one thing that matters
+5. (Close-up) her, half-smiling, stepping in
+
+**Dialogue:**
+> "What are you working on now?" / "Only Lisa AI." / "Alone?" / "With its specialist agents. Each has one job. I build it here and write about it every week." / "Then I get to see it up close."
+
+**Prompt:**
+> Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
+>
+> CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
+>
+> CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
+>
+> RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
+>
+> Aspect ratio 3:4 portrait. A 5-panel comic page, irregular mosaic with one tall panel. Panel 1 (Tall, Wide): the studio at night — the Builder standing at the workbench with one bright monitor and shelves of parts behind him, the Founder leaning in the doorway with her coat still on Panel 2 (Medium): him, turning halfway, one hand resting on the bench Panel 3 (Close-up): her, one eyebrow up, arms just starting to cross Panel 4 (Medium): him, calm, raising one finger as he counts the one thing that matters Panel 5 (Close-up): her, half-smiling, stepping in. Speech bubbles, English text only, reading left to right in a zigzag: "What are you working on now?" / "Only Lisa AI." / "Alone?" / "With its specialist agents. Each has one job. I build it here and write about it every week." / "Then I get to see it up close."
+
+---
+
+## 3. Outcome Block 1 — Work, Not a Demo — 3 panels — pattern: complaint-first
+
+**Setting:** corner cafe by the front window, morning light, two cups on the table
+**Layout:** diagonal cascade (largest to smallest)
 **Pattern:** complaint-first
-**Ratio:** 3:4 page image (588 x 784)
+**Ratio:** 3:4 portrait page image (896 x 1200)
+**Emotional turn:** skepticism, to understanding what "real" actually means
 
-**Panels:** Panel 1 (Medium): both walking a hallway at night, a phone between them Panel 2 (Close-up): her, annoyed Panel 3 (Medium): him calm, counting on his fingers Panel 4 (Close-up): her, resigned then amused
+**Panels:**
+1. (Wide) the corner cafe window table — the Founder across from the Builder, one cup in front of each of them, street life moving past the glass
+2. (Medium) him, leaning in, one fingertip resting on the table to make the point
+3. (Medium, two-shot) both in frame — her, still wary with a second bubble, him, unhurried and answering without looking away
 
 **Dialogue:**
-> "It gave a confident wrong answer. Again." / "Did you see which tool it called?" / "There's a way to see that?" / "There's a way to see everything. That's the job." / "Nobody told me the job was watching."
+> "What makes it different?" / "The rest hand back an answer. This one hands back finished work." / "How do I know it's real?" / "Because it's plugged into real tools and real software, not a demo screen."
 
 **Prompt:**
 > Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
-
-CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
-
-CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
-
-RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
-
-> A 4-panel comic page, overlapping, slightly rotated playing-card panels. Panel 1 (Medium): both walking a hallway at night, a phone between them Panel 2 (Close-up): her, annoyed Panel 3 (Medium): him calm, counting on his fingers Panel 4 (Close-up): her, resigned then amused Speech bubbles, reading left to right in a zigzag: "It gave a confident wrong answer. Again." / "Did you see which tool it called?" / "There's a way to see that?" / "There's a way to see everything. That's the job." / "Nobody told me the job was watching."
+>
+> CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
+>
+> CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
+>
+> RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
+>
+> Aspect ratio 3:4 portrait. A 3-panel comic page, diagonal cascade (largest to smallest). Panel 1 (Wide): the corner cafe window table — the Founder across from the Builder, one cup in front of each of them, street life moving past the glass Panel 2 (Medium): him, leaning in, one fingertip resting on the table to make the point Panel 3 (Medium, two-shot): both in frame — her, still wary, asking with a second bubble, him, unhurried and answering without looking away. Speech bubbles, English text only, reading left to right in a zigzag: "What makes it different?" / "The rest hand back an answer. This one hands back finished work." / "How do I know it's real?" / "Because it's plugged into real tools and real software, not a demo screen."
 
 ---
 
-## 5. Value block 3 — Ship
-**Setting:** train platform, train arriving
+## 4. Outcome Block 2 — One Big Agent, Many Specialists — 4 panels — pattern: question-first
+
+**Setting:** modern office corridor beside a glass wall, both walking
 **Layout:** loose diagonal ribbon corner to corner
 **Pattern:** question-first
-**Ratio:** 3:4 page image (588 x 784)
+**Ratio:** 3:4 portrait page image (896 x 1200)
+**Emotional turn:** wondering who does the actual work, to seeing how Lisa AI holds the pieces together
 
-**Panels:** Panel 1 (Wide): two figures on a train platform, train arriving Panel 2 (Medium): she holds a phone, he holds a bag Panel 3 (Close-up): her, worried Panel 4 (Medium): he points at the phone, then at her Panel 5 (Close-up): her, smiling
+**Panels:**
+1. (Wide) both walking down the office corridor beside a glass wall, their reflections travelling with them — the Founder asking, the Builder answering as they walk
+2. (Medium) her, glancing over, genuinely unsure who touches the work first
+3. (Medium) him, explaining with one open hand as he walks; then her, turning her head, questioning
+4. (Close-up) him, finishing the thought, certain and relaxed
 
 **Dialogue:**
-> "Is it online right now?" / "It's on my laptop." / "Then it isn't shipped. It's rehearsed." / "So today I put it somewhere other people can reach." / "That's the whole difference."
+> "Who starts the work?" / "Lisa. She takes it and breaks it into clear pieces." / "Then what?" / "She calls the two or three specialist agents the work actually depends on." / "Do they decide for themselves?" / "They argue it out. In the end Lisa hands back finished work with the decision already made."
 
 **Prompt:**
 > Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
-
-CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
-
-CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
-
-RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
-
-> A 5-panel comic page, loose diagonal ribbon corner to corner. Panel 1 (Wide): two figures on a train platform, train arriving Panel 2 (Medium): she holds a phone, he holds a bag Panel 3 (Close-up): her, worried Panel 4 (Medium): he points at the phone, then at her Panel 5 (Close-up): her, smiling Speech bubbles, reading left to right in a zigzag: "Is it online right now?" / "It's on my laptop." / "Then it isn't shipped. It's rehearsed." / "So today I put it somewhere other people can reach." / "That's the whole difference."
+>
+> CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
+>
+> CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
+>
+> RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
+>
+> Aspect ratio 3:4 portrait. A 4-panel comic page, loose diagonal ribbon corner to corner. Panel 1 (Wide): both walking down the office corridor beside a glass wall, their reflections travelling with them — the Founder asking, the Builder answering as they walk Panel 2 (Medium): her, glancing over, genuinely unsure who touches the work first Panel 3 (Medium): him, explaining with one open hand as he walks; then her, turning her head, questioning Panel 4 (Close-up): him, finishing the thought, certain and relaxed. Speech bubbles, English text only, reading left to right in a zigzag: "Who starts the work?" / "Lisa. She takes it and breaks it into clear pieces." / "Then what?" / "She calls the two or three specialist agents the work actually depends on." / "Do they decide for themselves?" / "They argue it out. In the end Lisa hands back finished work with the decision already made."
 
 ---
+
+## 5. Outcome Block 3 — Real Work, Not a Chat Reply — 5 panels — pattern: news-first
+
+**Setting:** late-evening office lobby, tall windows, city lights outside
+**Layout:** offset checkerboard
+**Pattern:** news-first
+**Ratio:** 3:4 portrait page image (896 x 1200)
+**Emotional turn:** surprise at the range of roles, to wanting to follow the build every week
+
+**Panels:**
+1. (Wide) the lobby at night — the Builder on a low bench, the Founder standing in front of him, city lights through the tall windows
+2. (Medium) him, ticking roles off on his fingers, at ease
+3. (Close-up) her, caught off guard, leaning closer
+4. (Medium) him, nodding once; then her, half-turned, asking over her shoulder
+5. (Close-up) him, warm and matter-of-fact
+
+**Dialogue:**
+> "Only product and code?" / "From product manager, designer and developer to finance, sales, support and security." / "Each one has an avatar and a job?" / "Exactly. Each one plugs into its own real environment." / "Where do I see all this?" / "I build them here and write every week about how far each one has got."
+
+**Prompt:**
+> Comic book page illustration, matching the linework, inking, and panel-shading technique of the provided reference comics — irregular panel layout with mixed sizes and shot types (wide establishing shots, medium shots, close-up reaction panels), panels arranged dynamically rather than a uniform grid. Warm red-orange color palette. No readable text anywhere in the scene itself — only speech bubbles carry text. Bold, chunky Marvel-style comic typography for speech bubbles. Sharp digital inking, dramatic cinematic lighting, high detail, glossy modern comic finish.
+>
+> CHARACTER 1 — "Builder": male founder character, clean-shaven face, completely devoid of mustache, beard, or any facial hair, sharp confident expression. The more experienced founder in the conversation — teaching, not lecturing — use the exact face that's attached.
+>
+> CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, shoulder-length or bob-length hair, sharp dark blazer over a blouse, confident and curious expression. A peer founder, not a student — she pushes back, asks sharp questions, and visibly connects the dots across the panels rather than just absorbing.
+>
+> RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
+>
+> Aspect ratio 3:4 portrait. A 5-panel comic page, offset checkerboard. Panel 1 (Wide): the lobby at night — the Builder on a low bench, the Founder standing in front of him, city lights through the tall windows Panel 2 (Medium): him, ticking roles off on his fingers, at ease Panel 3 (Close-up): her, caught off guard, leaning closer Panel 4 (Medium): him, nodding once; then her, half-turned, asking over her shoulder Panel 5 (Close-up): him, warm and matter-of-fact. Speech bubbles, English text only, reading left to right in a zigzag: "Only product and code?" / "From product manager, designer and developer to finance, sales, support and security." / "Each one has an avatar and a job?" / "Exactly. Each one plugs into its own real environment." / "Where do I see all this?" / "I build them here and write every week about how far each one has got."
