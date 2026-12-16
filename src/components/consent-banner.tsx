@@ -38,24 +38,28 @@ export function ConsentBanner({
   return (
     <div
       data-ph-exclude-click
-      className="absolute bottom-[25px] left-1/2 z-50 w-[min(92vw,420px)] -translate-x-1/2 flex flex-col gap-y-2.5 liquid-glass rounded-3xl px-5 py-4 text-secondary/90"
+      className="absolute bottom-[25px] left-1/2 z-50 w-[min(93vw,460px)] -translate-x-1/2 flex items-start gap-x-3 sm:flex-col sm:items-stretch sm:gap-y-2 liquid-glass rounded-2xl sm:rounded-3xl px-4 py-3 sm:px-5 sm:py-4 text-secondary/90"
     >
-      <p className="text-[20px]">{t("message")}</p>
-      <div className="flex gap-x-2.5 justify-end text-[16px] mt-2.5">
+      <p className="flex-1 text-[14px] leading-[1.55] sm:text-[18px] sm:leading-[1.6]">
+        {t("message")}
+      </p>
+      {/* Phones get the buttons stacked beside the text so the banner stays a
+          short bar and does not cover the page under it. */}
+      <div className="flex shrink-0 flex-col gap-y-1.5 sm:mt-2.5 sm:flex-row sm:justify-end sm:gap-x-2.5 sm:gap-y-0">
+        <Button
+          type="button"
+          onClick={() => choose("granted")}
+          className="text-[14px] px-3 sm:text-[18px] sm:px-5"
+        >
+          {t("accept")}
+        </Button>
         <Button
           type="button"
           variant="secondary"
           onClick={() => choose("denied")}
-          className="text-[18px] border px-5"
+          className="text-[14px] border px-3 sm:text-[18px] sm:px-5"
         >
           {t("decline")}
-        </Button>
-        <Button
-          type="button"
-          onClick={() => choose("granted")}
-          className="text-[18px] px-5"
-        >
-          {t("accept")}
         </Button>
       </div>
     </div>
