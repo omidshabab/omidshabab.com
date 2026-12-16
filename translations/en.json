@@ -6,7 +6,7 @@
     "close": "Close"
   },
   "cta": {
-    "follow_build": "Send me the weekly report"
+    "follow_build": "Send Me the Weekly Report"
   },
   "not_found": {
     "meta_title": "Not found",
@@ -14,20 +14,20 @@
     "back_to_home": "Back to the homepage"
   },
   "meta": {
-    "title": "Omid Shabab — a founder building agents",
+    "title": "Omid Shabab — A Founder Building Agents",
     "description": "Right now I'm working on Lisa AI — a Big Agent that calls a bench of specialist agents and carries the work to a final decision — every week I write what I built, what broke and what I decided",
     "og_alt": "Omid Shabab — Founder",
     "job_title": "Founder"
   },
   "header": {
     "role": "Founder",
-    "cta": "Get the weekly report",
+    "cta": "Get the Weekly Report",
     "github_cta": "View on GitHub",
     "name": "Omid Shabab"
   },
   "hero": {
-    "title_prefix": "I'm Omid Shabab — a founder building agents that don't only answer in demos —",
-    "title_highlight": "they have to answer in production",
+    "title_prefix": "I'm Omid Shabab — A Founder Building Agents That Don't Only Answer in Demos —",
+    "title_highlight": "They Have to Answer in Production",
     "subtitle": "Lisa AI is one of them — a Big Agent that takes the work, breaks it into clear pieces, calls its specialist agents and hands back a finished piece of work with a decision made — not published yet — I'm building it here and writing about it every week",
     "value_props": {
       "v1": "A short email every week — what I built, what broke, what I decided",
@@ -38,18 +38,18 @@
     "image_alt": "Comic of Omid Shabab and Lisa AI"
   },
   "trust_line": {
-    "prefix": "A builder at heart — founder first, product manager second —",
-    "highlight": "Right now I'm working only on Lisa AI and its specialist agents"
+    "prefix": "A Builder at Heart — Founder First, Product Manager Second —",
+    "highlight": "Right Now I'm Working Only on Lisa AI and Its Specialist Agents"
   },
   "building": {
-    "title_prefix": "Right now I'm working on one thing —",
+    "title_prefix": "Right Now I'm Working on One Thing —",
     "title_highlight": "Lisa AI",
     "body": "Lisa AI isn't published yet — it's a Big Agent that takes the work, breaks it into clear pieces, calls the two or three specialist agents the work actually depends on and hands back a finished piece of work with a decision made — every specialist agent is meant to connect to real harnesses, software and environments and do real business work — these aren't videos or demos — they're meant to actually work",
     "image_alt": "Comic of building Lisa AI"
   },
   "agents": {
     "heading_prefix": "One Big Agent —",
-    "heading_highlight": "and fifteen specialist agents",
+    "heading_highlight": "And Fifteen Specialist Agents",
     "intro": "Lisa AI splits the work and hands each part to its specialist agent — from product manager and designer and developer to finance, sales, support and security — each one has their own avatar and their own job",
     "list": {
       "lisa": {
@@ -120,27 +120,27 @@
   },
   "outcomes": {
     "block1": {
-      "eyebrow": "What I build",
-      "title": "Agents that do the work, not demos",
+      "eyebrow": "What I Build",
+      "title": "Agents That Do the Work, Not Demos",
       "body": "Personas, code, tools and workflows — I build all of it myself — Lisa AI and its specialist agents are being built right here from day one, not on a slide",
       "image_alt": "Comic of building agents"
     },
     "block2": {
-      "eyebrow": "How they work",
-      "title": "One Big Agent, several specialist agents",
+      "eyebrow": "How They Work",
+      "title": "One Big Agent, Several Specialist Agents",
       "body": "Work reaches Lisa AI — she breaks it into clear pieces — calls the two or three specialist agents the work depends on — they argue it through and in the end Lisa hands back a finished piece of work with a decision made",
       "image_alt": "Comic of the Big Agent and specialist agents"
     },
     "block3": {
-      "eyebrow": "What they're built for",
-      "title": "Real business work, not just an answer in a chat",
+      "eyebrow": "What They're Built For",
+      "title": "Real Business Work, Not Just an Answer in a Chat",
       "body": "Every agent connects to real tools, software and environments — they're meant to do real business work — from product and sales to finance and support",
       "image_alt": "Comic of agents doing real work"
     }
   },
   "audience": {
-    "heading_prefix": "Who this is for —",
-    "heading_highlight": "for anyone who wants to see exactly what I'm building",
+    "heading_prefix": "Who This Is For —",
+    "heading_highlight": "For Anyone Who Wants to See Exactly What I'm Building",
     "items": {
       "founders": {
         "title": "Founders",
@@ -157,77 +157,77 @@
     }
   },
   "timeline": {
-    "title_prefix": "Building in public —",
-    "title_highlight": "starting today",
-    "intro": "Started building the main agent and its specialist agents today — every week I write what got built, what broke and what was decided",
+    "title_prefix": "Building in Public —",
+    "title_highlight": "Starting Today",
+    "intro": "Started building Lisa AI and its specialist agents today — every week I write what got built, what broke and what was decided",
     "items": {
       "item1": {
         "date": "December 16, 2026",
-        "event": "Started building Lisa AI's main agent and its specialist agents"
+        "event": "Started Building Lisa AI and Its Specialist Agents"
       }
     }
   },
   "how_it_works": {
-    "heading_prefix": "In the weekly email",
-    "heading_highlight": "what's inside",
+    "heading_prefix": "In the Weekly Email",
+    "heading_highlight": "What's Inside",
     "intro": "A short email every week — a fuller report every month",
     "steps": {
       "step1": {
-        "label": "What I built —",
-        "title": "That same week",
+        "label": "What I Built —",
+        "title": "That Same Week",
         "body": "The thing that actually got built and works now — with technical detail, not slogans"
       },
       "step2": {
-        "label": "What broke —",
-        "title": "No censoring",
+        "label": "What Broke —",
+        "title": "No Censoring",
         "body": "What didn't work or broke and what I learned — exactly as it is"
       },
       "step3": {
-        "label": "What I decided —",
-        "title": "And why",
+        "label": "What I Decided —",
+        "title": "And Why",
         "body": "The decisions I made that week and the reason behind them — before anyone knew if they were right"
       }
     }
   },
   "faq": {
-    "heading_prefix": "One of these",
-    "heading_highlight": "is probably your question",
+    "heading_prefix": "One of These",
+    "heading_highlight": "Is Probably Your Question",
     "items": {
       "q1": {
-        "question": "What exactly is Lisa AI?",
+        "question": "What Exactly Is Lisa AI?",
         "answer": "It's a Big Agent that takes the work, breaks it into clear pieces, calls its specialist agents and hands back a finished piece of work with a decision made — its specialist team runs from product manager and designer and developer to finance, sales, support and security"
       },
       "q2": {
-        "question": "Can I use it?",
+        "question": "Can I Use It?",
         "answer": "Not yet — Lisa AI isn't published yet — it's being built now and I write about it every week"
       },
       "q3": {
-        "question": "What do you send in the newsletter?",
+        "question": "What Do You Send in the Newsletter?",
         "answer": "A short email every week — what I built, what broke and what I decided — plus a fuller report every month"
       },
       "q4": {
-        "question": "Why build in public?",
+        "question": "Why Build in Public?",
         "answer": "Because the result isn't the only thing that matters — decisions and mistakes are part of the work too — I write them down every week, whether it was a good week or not"
       },
       "q5": {
-        "question": "Are you working only on Lisa AI right now?",
+        "question": "Are You Working Only on Lisa AI Right Now?",
         "answer": "Yes — Lisa AI and its specialist agents have all of my focus"
       },
       "q6": {
-        "question": "How do I get in touch?",
+        "question": "How Do I Get in Touch?",
         "answer": "Email omidshabab.founder@gmail.com — I read everything"
       }
     },
     "contact": {
       "title_prefix": "Still",
-      "title_highlight": "have a question? —",
+      "title_highlight": "Have a Question? —",
       "body": "Didn't find what you were looking for? Email me directly — I read everything",
       "email_cta": "omidshabab.founder@gmail.com —"
     }
   },
   "final_cta": {
-    "title_prefix": "Watch Lisa AI get built —",
-    "title_highlight": "starting this week",
+    "title_prefix": "Watch Lisa AI Get Built —",
+    "title_highlight": "Starting This Week",
     "subtitle": "Leave your email — a short email every week on what I built, what broke and what I decided — plus a fuller report every month"
   },
   "footer": {
@@ -249,14 +249,14 @@
     "accept": "پذیرفتن"
   },
   "registration_form": {
-    "dialog_title": "Send me the <accent>weekly report</accent> —",
+    "dialog_title": "Send Me the <accent>Weekly Report</accent> —",
     "dialog_description": "— Drop your name and email and every week I'll send what I built, what broke and what I decided — no spam",
-    "email_only_title": "Drop your <accent>email</accent>",
+    "email_only_title": "Drop Your <accent>Email</accent>",
     "email_only_description": "— I'll handle the rest",
     "fields": {
       "name": "Name —",
-      "email": "Email address —",
-      "phone": "Phone number (optional) —"
+      "email": "Email Address —",
+      "phone": "Phone Number (Optional) —"
     },
     "placeholders": {
       "name": "Omid Shabab",
@@ -265,8 +265,8 @@
     },
     "continue": "Continue —",
     "sending": "Sending —",
-    "on_list": "You're on the list —",
-    "notify": "Send me the weekly report",
+    "on_list": "You're on the List —",
+    "notify": "Send Me the Weekly Report",
     "errors": {
       "name_required": "Please enter your name",
       "name_plain_text": "Please use plain text only for your name",
@@ -279,7 +279,7 @@
       "submit_email": "Couldn't save your email right now — try again",
       "submit_seat": "Couldn't save your spot right now — try again"
     },
-    "submit": "Send me the weekly report"
+    "submit": "Send Me the Weekly Report"
   },
   "dock": {
     "home": "Omid Shabab",
@@ -289,6 +289,6 @@
     "scorecard": "Sc —",
     "scorecard_tooltip": "Scorecard",
     "guide": "Gu —",
-    "guide_tooltip": "Guide to building agents"
+    "guide_tooltip": "Guide to Building Agents"
   }
 }
