@@ -6,7 +6,7 @@
     "close": "Close"
   },
   "cta": {
-    "follow_build": "Send me the weekly report — Now"
+    "follow_build": "Send me the weekly report"
   },
   "not_found": {
     "meta_title": "Not found",
@@ -21,8 +21,8 @@
   },
   "header": {
     "role": "Founder",
-    "cta": "Get the weekly report — Now",
-    "github_cta": "View on GitHub — Now",
+    "cta": "Get the weekly report",
+    "github_cta": "View on GitHub",
     "name": "Omid Shabab"
   },
   "hero": {
@@ -279,7 +279,7 @@
       "submit_email": "Couldn't save your email right now — try again",
       "submit_seat": "Couldn't save your spot right now — try again"
     },
-    "submit": "Send me the weekly report — Now"
+    "submit": "Send me the weekly report"
   },
   "dock": {
     "home": "Omid Shabab",
