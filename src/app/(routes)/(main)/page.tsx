@@ -1,10 +1,10 @@
 import WindowLayout from "@/components/window-layout";
 import LandingHeroSectionV1 from "./_sections/hero";
 import LandingTrustLineSectionV1 from "./_sections/trust-line";
-import LandingProblemSectionV1 from "./_sections/problem";
-import LandingSocialProofBlockNum1SectionV1 from "./_sections/social-proof-block-num1";
-import LandingSocialProofBlockNum2SectionV1 from "./_sections/social-proof-block-num2";
+import LandingWhatImBuildingSectionV1 from "./_sections/what-im-building";
+import LandingAgentsSectionV1 from "./_sections/agents";
 import LandingThreeDreamOutcomeBlocksSectionV1 from "./_sections/three-dream-outcome-blocks";
+import LandingAudienceSectionV1 from "./_sections/who-this-is-for";
 import LandingWhatIHaveBuiltSectionV1 from "./_sections/what-ive-built";
 import LandingHowItWorksSectionV1 from "./_sections/how-it-works";
 import LandingFAQSectionV1 from "./_sections/faq";
@@ -17,19 +17,17 @@ const Page = () => {
 
       <LandingTrustLineSectionV1 />
 
-      <LandingProblemSectionV1 webhookUrl={process.env.WEBHOOK_URL} />
-
-      <LandingSocialProofBlockNum1SectionV1
+      <LandingWhatImBuildingSectionV1
         webhookUrl={process.env.WEBHOOK_URL}
       />
+
+      <LandingAgentsSectionV1 />
 
       <LandingThreeDreamOutcomeBlocksSectionV1
         webhookUrl={process.env.WEBHOOK_URL}
       />
 
-      <LandingSocialProofBlockNum2SectionV1
-        webhookUrl={process.env.WEBHOOK_URL}
-      />
+      <LandingAudienceSectionV1 />
 
       <LandingWhatIHaveBuiltSectionV1 webhookUrl={process.env.WEBHOOK_URL} />
 

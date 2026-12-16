@@ -24,6 +24,7 @@ const LandingHowItWorksSectionV1 = ({
               {t("heading_highlight")}
             </span>
           </h2>
+          <p className="text-center">{t("intro")}</p>
         </div>
 
         <NewsletterForm cta_location="how-i-build" webhookUrl={webhookUrl} />

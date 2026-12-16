@@ -3,7 +3,7 @@
 import { Button } from "@/components/button";
 import RegistrationForm from "@/components/registration-form";
 import { routes } from "@/config/routes";
-import { GITHUB_REPO_URL } from "@/lib/constants";
+import { GITHUB_PROFILE_URL } from "@/lib/constants";
 import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import Link from "next/link";
@@ -53,13 +53,13 @@ const Header = ({ webhookUrl }: { webhookUrl?: string }) => {
       <div className="hidden min-[450px]:flex items-center pb-2.5">
         {isCreatorStudio ? (
           <Button asChild variant="secondary">
-            <a href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">
+            <a href={GITHUB_PROFILE_URL} target="_blank" rel="noopener noreferrer">
               {t("github_cta")}
             </a>
           </Button>
         ) : (
           <RegistrationForm
-            primary_cta={tCta("follow_build")}
+            primary_cta={t("cta")}
             cta_location="header"
             webhookUrl={webhookUrl}
             source="website"

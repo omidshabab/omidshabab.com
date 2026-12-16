@@ -5,8 +5,12 @@ import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 
-const LandingProblemSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
-  const t = useTranslations("problem");
+const LandingWhatImBuildingSectionV1 = ({
+  webhookUrl,
+}: {
+  webhookUrl?: string;
+}) => {
+  const t = useTranslations("building");
 
   return (
     <SectionWrapper>
@@ -19,7 +23,10 @@ const LandingProblemSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
           <p>{t("body")}</p>
         </div>
 
-        <NewsletterForm cta_location="problem" webhookUrl={webhookUrl} />
+        <NewsletterForm
+          cta_location="what-im-building"
+          webhookUrl={webhookUrl}
+        />
       </div>
 
       <div
@@ -38,4 +45,4 @@ const LandingProblemSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
   );
 };
 
-export default LandingProblemSectionV1;
+export default LandingWhatImBuildingSectionV1;

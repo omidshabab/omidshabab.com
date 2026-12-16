@@ -1,21 +1,17 @@
 # Omid Shabab
 
-> Weekly build-in-public reports on building Dastyare Social — real numbers, real decisions, no highlight reel.
+> Founder building Lisa AI — a big intelligence that calls a bench of specialist agents and carries the work to a decision. Weekly build-in-public notes.
 
-Omid Shabab is a self-taught builder and the founder of Dastyare Social.
-This site documents the build in real time for founders and investors:
-weekly reports, the reasoning behind major decisions as they are made,
-and an honest read on what is working and what is not.
+Omid Shabab is a self-taught builder and founder. He is currently working on Lisa AI (Big Agent) and its fifteen specialist agents, each with an avatar and a role, built to connect to harnesses, software and environments and do real business work. Lisa AI is not published yet; it is being built in public.
 
 ## Pages
 
-- [Home](https://omidshabab.vercel.app/): Build-in-public homepage — headline,
-  value props, problem, benefit blocks, launch timeline, FAQ, newsletter signup.
+- [Home](https://omidshabab.vercel.app/): Founder homepage — what he is building, the agent bench, what he does, who the site is for, build-in-public timeline, weekly email, FAQ and newsletter signup.
 
 ## Newsletter
 
-- Topic: weekly build-in-public report (shipped work, misses, real numbers).
-- Signup: name (optional) + email (required) via the on-page form.
+- Topic: a short weekly email on what he built, what broke and what he decided — plus a fuller monthly report.
+- Signup: name + email via the on-page form.
 - Contact: omidshabab.founder@gmail.com
 
 ## Social profiles

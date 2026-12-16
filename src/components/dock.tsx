@@ -6,29 +6,22 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
-import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
-const DOCK_ITEMS = [
-  {
-    href: "/",
-    label: "Omid Shabab",
-    tooltip: "Omid Shabab",
-    src: "/profile-image.png",
-    external: false,
-    avatar: true,
-  },
-  {
-    href: "https://dastyare.social",
-    label: "DS —",
-    tooltip: "Dastyare Social — ORG",
-    external: true,
-    avatar: false,
-  },
-];
+const WORKSHOP_URL = "https://omidshabab-workshop.vercel.app/v1";
+const SCORECARD_URL = "https://omidshabab-scorecard.vercel.app/v1";
+const GUIDE_URL = "https://omidshabab-magnet.vercel.app/v1";
+
+const PRODUCTS = [
+  { key: "workshop", href: WORKSHOP_URL },
+  { key: "scorecard", href: SCORECARD_URL },
+  { key: "guide", href: GUIDE_URL },
+] as const;
 
 const Dock = () => {
   const dockRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
+  const t = useTranslations("dock");
 
   useGSAP(() => {
     const dock = dockRef.current;
@@ -42,7 +35,7 @@ const Dock = () => {
       const { left } = dock.getBoundingClientRect();
       const icons = dock.querySelectorAll<HTMLDivElement>(".dock-icon");
 
-      const stats = Array.from(icons, (icon) => {
+      const stats = Array.from(icons).map((icon) => {
         const { left: iconLeft, width } = icon.getBoundingClientRect();
         const center = iconLeft - left + width / 2;
         const distance = Math.abs(mouseX - center);
@@ -111,83 +104,101 @@ const Dock = () => {
     };
   }, []);
 
+  const tileClass =
+    "h-10 w-10 flex justify-center items-center bg-primary/5 duration-900 overflow-hidden border border-primary/5";
+
+  const tooltip = (text: string) => (
+    <span
+      className="dock-tooltip pointer-events-none absolute z-[60] bottom-full mb-2 left-1/2 whitespace-nowrap liquid-glass rounded-full tracking-tighter px-2 py-0.5 text-xs"
+      style={{
+        opacity: 0,
+        transform: "translateX(-50%) translateY(4px)",
+      }}
+    >
+      {text}
+    </span>
+  );
+
+  const dot = (active = false) => (
+    <div
+      className={`rounded-full w-1 h-1 mt-1 bg-primary/10 border border-primary/20 group-hover:border-primary/40 ${
+        active ? "border-primary/40 bg-primary/40" : ""
+      }`}
+    />
+  );
+
+  const homeActive = pathname === "/";
+
   return (
     <div className="flex shrink-0 w-full justify-center items-end">
       <div
         ref={dockRef}
-        className="sticky bottom-0 mb-5 z-50 bg-primary/3 rounded-3xl flex gap-x-2 px-3 py-3 border border-primary/5 select-none"
+        className="sticky bottom-0 mb-5 z-50 bg-primary/3 rounded-3xl flex justify-center items-center gap-x-2 px-2.5 py-3 border border-primary/5 select-none"
       >
-        {DOCK_ITEMS.map((item) => {
-          const active =
-            item.href === "/"
-              ? pathname === "/"
-              : pathname.startsWith(item.href);
-
-          return (
-            <div
-              key={item.href}
-              className="dock-icon flex flex-col justify-start items-center relative group"
-            >
-              {/* Tooltip */}
-              <span
-                className="dock-tooltip pointer-events-none absolute z-[60] -top-5.5 left-1/2 -translate-x-1/2 whitespace-nowrap liquid-glass rounded-full tracking-tighter px-1 text-xs"
-                style={{
-                  opacity: 0,
-                  transform: "translateX(-50%) translateY(4px)",
-                }}
-              >
-                {item.tooltip}
-              </span>
-
-              <Link
-                href={item.href}
-                target={item.external ? "_blank" : undefined}
-                rel={item.external ? "noopener noreferrer" : undefined}
-                className={cn(
-                  "h-10 w-10 flex justify-center items-center bg-primary/5 duration-900 overflow-hidden border border-primary/5",
-                  item.avatar ? "rounded-full" : "rounded-xl",
-                  active && "border-primary/15",
-                )}
-                aria-label={item.tooltip}
-              >
-                {item.avatar && item.src ? (
-                  <div className="p-0.5 border border-primary/15 rounded-full">
-                    <Image
-                      src={item.src}
-                      alt={item.label}
-                      width={32}
-                      height={32}
-                      loading="lazy"
-                      className="aspect-square rounded-full"
-                    />
-                  </div>
-                ) : item.src ? (
-                  <Image
-                    src={item.src}
-                    alt={item.label}
-                    width={40}
-                    height={40}
-                    loading="lazy"
-                    className="aspect-square"
-                  />
-                ) : (
-                  <span
-                    className="whitespace-nowrap text-xs"
-                    dir={item.external ? "ltr" : undefined}
-                  >
-                    {item.label}
-                  </span>
-                )}
-              </Link>
-
-              <div
-                className={`rounded-full w-1 h-1 mt-1 bg-primary/10 border border-primary/20 group-hover:border-primary/40 ${
-                  active ? "border-primary/40 bg-primary/40" : ""
-                }`}
+        {/* Home — portrait */}
+        <div className="dock-icon flex flex-col justify-start items-center relative group">
+          {tooltip(t("home"))}
+          <Link
+            href="/"
+            className={`${tileClass} rounded-full ${
+              homeActive ? "border-primary/15" : ""
+            }`}
+            aria-label={t("home")}
+          >
+            <div className="p-0.5 border border-primary/15 rounded-full">
+              <Image
+                src="/profile-image.png"
+                alt={t("home")}
+                width={32}
+                height={32}
+                loading="lazy"
+                className="aspect-square rounded-full"
               />
             </div>
-          );
-        })}
+          </Link>
+          {dot(homeActive)}
+        </div>
+
+        {/* Lisa AI — avatar only, hoverable, no link for now */}
+        <div className="dock-icon flex flex-col justify-start items-center relative group">
+          {tooltip(t("lisa"))}
+          <div
+            className={`${tileClass} rounded-full`}
+            aria-label={t("lisa")}
+          >
+            <div className="p-0.5 border border-primary/15 rounded-full">
+              <Image
+                src="/images/agents/lisa.webp"
+                alt={t("lisa")}
+                width={32}
+                height={32}
+                loading="lazy"
+                className="aspect-square rounded-full"
+              />
+            </div>
+          </div>
+          {dot()}
+        </div>
+
+        {/* Other things I've made — two-character square tiles, secondary links */}
+        {PRODUCTS.map((item) => (
+          <div
+            key={item.key}
+            className="dock-icon flex flex-col justify-start items-center relative group"
+          >
+            {tooltip(t(`${item.key}_tooltip`))}
+            <a
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${tileClass} rounded-xl whitespace-nowrap text-xs`}
+              aria-label={t(`${item.key}_tooltip`)}
+            >
+              {t(item.key)}
+            </a>
+            {dot()}
+          </div>
+        ))}
       </div>
     </div>
   );

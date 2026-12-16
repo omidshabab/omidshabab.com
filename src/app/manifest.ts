@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Omid Shabab — Building in Public",
+    name: "Omid Shabab — Founder",
     short_name: "Omid Shabab",
     description:
-      "Weekly build-in-public reports on building Dastyare Social — real numbers, real decisions, no highlight reel.",
+      "Building Lisa AI — a big intelligence that calls a bench of specialist agents and carries the work to a decision — weekly build-in-public notes.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

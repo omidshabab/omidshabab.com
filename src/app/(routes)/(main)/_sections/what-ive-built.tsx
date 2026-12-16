@@ -4,7 +4,7 @@ import NewsletterForm from "@/components/newsletter-form";
 import SectionWrapper from "@/components/section-wrapper";
 import { useTranslations } from "next-intl";
 
-const items = ["item1", "item2", "item3", "item4"] as const;
+const allItems = ["item1", "item2", "item3", "item4"] as const;
 
 const LandingWhatIHaveBuiltSectionV1 = ({
   webhookUrl,
@@ -12,6 +12,7 @@ const LandingWhatIHaveBuiltSectionV1 = ({
   webhookUrl?: string;
 }) => {
   const t = useTranslations("timeline");
+  const items = allItems.filter((item) => t.has(`items.${item}.event`));
 
   return (
     <SectionWrapper className="justify-center items-center">
