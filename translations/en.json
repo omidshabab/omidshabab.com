@@ -244,9 +244,9 @@
     }
   },
   "consent": {
-    "message": "ما از کوکی‌های تحلیلی استفاده می‌کنیم تا بفهمیم بازدیدکنندگان چطور از این سایت استفاده می‌کنند و آن را بهتر کنیم",
-    "decline": "رد کردن",
-    "accept": "پذیرفتن"
+    "message": "We use analytics cookies to understand how visitors use this site and improve it",
+    "decline": "Decline",
+    "accept": "Accept"
   },
   "registration_form": {
     "dialog_title": "Send Me the <accent>Weekly Report</accent> —",
