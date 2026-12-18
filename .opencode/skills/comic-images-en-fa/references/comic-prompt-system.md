@@ -21,7 +21,7 @@ CHARACTER 2 — "Founder": female founder character, early-to-mid 30s, dark brow
 RENDERING NOTE: warm red-orange duotone only, matching a vintage sun-faded comic print — no other hues. No title lettering, no caption boxes, no logos anywhere in the image.
 ```
 
-The "Bold, chunky Marvel-style comic typography" line and the LETTERING clause are mandatory in every prompt.
+The "Bold, chunky Marvel-style comic typography" line and the LETTERING clause are mandatory in every prompt. The exact italic font rules (English: Comic Neue Bold, sheared 0.16, condensed 0.90, UPPERCASE) and the Persian overlay font rules (Estedad 7 FD Regular, RTL-shaped, `TRACK 0.975`, ZWNJ, Persian digits) live in `references/typography-rules.md` — read it before writing prompts.
 
 ## Slot fields in a prompt doc
 

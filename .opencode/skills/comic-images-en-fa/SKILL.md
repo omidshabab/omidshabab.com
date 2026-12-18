@@ -1,6 +1,6 @@
 ---
 name: comic-images-en-fa
-description: Build English and Persian (fa) comic-style section images and share cards for the omidshabab.com sites (website, workshop, waitlist, scorecard, magnet): approved Persian dialogues, self-contained English prompt docs, Gemini generation via ego-browser, bubble re-lettering and edge cropping, Persian .fa.webp overlays in Estedad, locale-aware image wiring, English-only OG share cards, verification and commit. Use whenever the user asks to create or update comic images, comic prompts, Persian comic versions (.fa.webp), re-letter or crop generated comic pages, make a comic OG card, or wire locale-aware section images in any of these repos.
+description: Build English and Persian (fa) comic-style section images and share cards for the omidshabab.com sites (website, workshop, waitlist, scorecard, magnet): approved Persian dialogues, self-contained English prompt docs, Gemini generation via ego-browser, bubble re-lettering and edge cropping, Persian .fa.webp overlays in Estedad, locale-aware image wiring, English-only OG share cards, verification and commit. Includes the exact typography rules: English comic lettering in italic Comic Neue Bold (sheared, condensed, uppercase) and Persian text in Estedad 7 (RTL-shaped, connected, ZWNJ, Persian digits, tight tracking, negative letter-spacing). Use whenever the user asks to create or update comic images, comic prompts, Persian comic versions (.fa.webp), re-letter or crop generated comic pages, make a comic OG card, or wire locale-aware section images in any of these repos.
 ---
 
 # Comic images — English + Persian
@@ -30,20 +30,22 @@ If the user approves the dialogues and images, that approval covers only those o
 - **Route ownership.** `waitlist` `/ai-agent-course/*` and `/confirmation/*` are the course waitlist — never overwrite them. The paid workshop lives only under `/paid-workshop/*`. Free workshop copy never mentions paid; paid never mentions free; magnet never mentions the course. Never repurpose an existing route for new copy; add a route or namespace.
 - **Never ship a half-translated set.** Either every slot has a `.fa.webp` or the section keeps the English one.
 - **Do not touch** webhooks, `~/Documents/dastyare.social` originals, or Docker. Commit and push only the approved files, as `Omid Shabab <100057185+omidshabab@users.noreply.github.com>`, to `main` (Vercel auto-deploys).
+- **Typography is part of the deliverable — read `references/typography-rules.md` before writing prompts or drawing text.** English bubbles are italic comic lettering: Comic Neue Bold, UPPERCASE, sheared 0.16, condensed 0.90, baseline jitter — never upright, never a clean sans-serif, never Gemini's raw lettering, never hand-added. Persian bubbles are Estedad 7 (FD) Regular, reshaped RTL and centred, `TRACK 0.975`, `LEADING 1.12`, ZWNJ and Persian digits preserved. Site typography after wiring: Estedad first for FA, Pally for EN, negative `letter-spacing`, wider Persian `word-spacing`. The full mistake list is in `references/typography-rules.md` — it exists because those mistakes were made before.
 - **No numbers invented:** no price, date, duration, capacity or page count in dialogues or prompts unless the settled copy of that page says so.
 - Two references only on every Gemini prompt: Omid's profile photo (`~/Documents/profile_images/profile_image.png`) and the Founder crop (`~/Documents/Default Project/shots/web/gen/founder-ref-a.png`). Attach nothing else; fresh chat per image; switch Google account inside the same profile on daily limit.
 
 ## Bundled files
 
 - `references/comic-prompt-system.md` — exact base text, character blocks, LETTERING clause, slot document template, OG template, review pass.
-- `references/fa-dialogue-rules.md` — `comic-dialogues-fa.md` format, colloquial Persian rules, banned characters/terms, count rules.
+- `references/fa-dialogue-rules.md` — `comic-dialogues-fa.md` format, colloquial Persian rules, banned characters/terms, count rules, Persian digits/ZWNJ.
+- `references/typography-rules.md` — exact English italic lettering rules (Comic Neue Bold, shear 0.16, condense 0.90, UPPERCASE, jitter, mandatory LETTERING clause), exact Persian font and text rules (Estedad 7 FD Regular, reshaping/bidi, TRACK 0.975, LEADING 1.12, ZWNJ, Persian digits), and the site-wide font/tracking rules in `fonts.ts` + `globals.css`.
 - `references/site-map.md` — per-repo pages, slots, filenames, sizes, OG wiring, dev ports, namespaces.
 - `scripts/gen-slot.sh` — generate one English page in Gemini from a prompt doc.
-- `scripts/reletter.py` — erase Gemini bubbles and re-render English lines in Comic Neue Bold italic-sheared at `assets/ComicNeue-Bold.ttf`.
+- `scripts/reletter.py` — erase Gemini bubbles and re-render English lines UPPERCASE in Comic Neue Bold, sheared 0.16, condensed 0.90, baseline/advance jitter, at `assets/ComicNeue-Bold.ttf`.
 - `scripts/crop-edges.py` — edge crop (10px paper margin) + final resize → WEBP q90 (and PNG for OG with `--png`).
-- `scripts/fa-bubbles.py` — erase English bubbles and render Persian lines in Estedad Regular, via manifest or single image.
+- `scripts/fa-bubbles.py` — erase English bubbles and render Persian lines in Estedad 7 Regular (reshaped RTL, centred, two-pass 1.35× cap), via manifest or single image.
 - `scripts/locale-images-codemod.py` — add `useLocale()` and `locale === "fa" ? "*.fa.webp" : "*.webp"` sources under `<repo>/src`.
-- `assets/ComicNeue-Bold.ttf`, `assets/ComicNeue-BoldItalic.ttf` — re-lettering fonts.
+- `assets/ComicNeue-Bold.ttf` — the English lettering font used by `reletter.py`; `assets/ComicNeue-BoldItalic.ttf` — its true italic sibling, bundled for reference only (the renderer shears Bold itself).
 
 Paths are relative to the repo root containing `.opencode/skills/comic-images-en-fa/` unless noted. Shared working files (raw generations, manifests, `comic-dialogues-fa.md`) live in `~/Documents/Default Project/shots/`; `COMIC_GEN_DIR` overrides the generated-output folder (default `~/Documents/Default Project/shots/web/gen`).
 
@@ -76,10 +78,10 @@ Work from the approved Persian lines and write/rebuild `<repo>/docs/comic-prompt
 - Files: `landing.md`, `confirmation.md`, `results.md`, `og.md`; `waitlist` additionally has `course-landing.md` + `course-og.md`; `website` has `home.md`.
 - Doc intro: image count, slot list, no-image slots; the exact-two-references rule; fresh chat per image; all bubble text model-generated, never added by hand; facts that must not be invented; the heading of the matching section in `comic-dialogues-fa.md`; the panel/bubble count list.
 - Each slot: `## N. Slot — N panels — pattern: question-first|complaint-first|news-first` with `**Setting:**`, `**Layout:**`, `**Pattern:**`, `**Ratio:**`, `**Emotional turn:**`, `**Panels:**`, `**Dialogue:**` (English rendering of the approved FA lines, `Founder:` / `Builder:`), `**Prompt:**`.
-- Every prompt self-contained: full base text + LETTERING italic clause + CHARACTER 1 Builder + CHARACTER 2 Founder + RENDERING NOTE + aspect/bleed/grounding/trapezoid-panel paragraph + `Attached references: Image 1 … Image 2 …` + layout + numbered `Panel n (shot): …` + numbered speech-bubble list with `Founder (woman) says:` / `Builder (man) says:` and exact English lines + FINAL CHECK clause.
+- Every prompt self-contained: full base text + the mandatory `Marvel-style comic typography` sentence + the full `LETTERING (mandatory, most important)` italic clause + CHARACTER 1 Builder + CHARACTER 2 Founder + RENDERING NOTE + aspect/bleed/grounding/trapezoid-panel paragraph + `Attached references: Image 1 … Image 2 …` + layout + numbered `Panel n (shot): …` + numbered speech-bubble list with `Founder (woman) says:` / `Builder (man) says:` and exact English lines + the `FINAL CHECK` italic-slant tail. See `references/typography-rules.md` Part A for the exact wording and the mistakes to avoid.
 - Rotate openers, vary settings and layouts across a page, never reuse a setting within a page, no in-scene text, no banned metaphor props (corkboards, sticky notes, tangled rope/cord), no story arc across images.
 - OG doc: 1200×626, left comic block ~63%, right panel ~33% its own bordered rectangle left flat/plain/empty (headline, arrow, CTA added later), no date/price/duration.
-- Review pass at the end of `references/comic-prompt-system.md` before generating.
+- Review pass at the end of `references/comic-prompt-system.md` before generating, including the typography check (Marvel line, full LETTERING clause, FINAL CHECK tail present in every prompt).
 
 ## Stage 3 — English generation (Gemini)
 
@@ -105,7 +107,7 @@ python3 .opencode/skills/comic-images-en-fa/scripts/reletter.py \
   "line 1" "line 2" "line 3" "line 4"
 ```
 
-   Detection order is top-to-bottom rows, left-to-right. `reletter.py` erases each bubble and renders the line UPPERCASE in Comic Neue Bold with shear 0.16, condense 0.90, stroke and per-letter baseline jitter.
+   Detection order is top-to-bottom rows, left-to-right. `reletter.py` erases each bubble and renders the line UPPERCASE in **Comic Neue Bold** (`assets/ComicNeue-Bold.ttf`) with shear 0.16, condense 0.90, 1 px stroke, per-letter baseline jitter ±0.07 em and advance jitter ±3%. Never skip this step or accept Gemini's own lettering (upright, sans-serif, thin, mixed-slant or title-case lettering all fail — see `references/typography-rules.md` Part A). Check every re-lettered page: all caps, all italic, clean erasures, text centred in each bubble, order correct.
 
 2. **Crop edges and size** (always, right after re-lettering):
 
@@ -149,9 +151,9 @@ Same scene and layout as the approved English page; only bubble text becomes Per
 python3 .opencode/skills/comic-images-en-fa/scripts/fa-bubbles.py --manifest ~/Documents/Default\ Project/shots/fa-manifest-<repo>.json
 ```
 
-   It detects bright enclosed bubbles, erases the English text, and renders Estedad Regular (shaped RTL, centered), with a two-pass size fit capped at 1.35× the smallest fitted size, `PAD_FRAC 0.09`, `LEADING 1.12`, `TRACK 0.975`, max 9 lines, ink `rgb(28,20,16)`, WEBP q92.
-4. Output goes next to the English file as `<name>.fa.webp`. If a line is too long, split it across two bubbles (manifest `lines` + `bubbles` override) — never reword.
-5. Re-check visually: every bubble legible, Persian shaped and right-aligned, text centered in the balloon, no clipped tails.
+   It detects bright enclosed bubbles, erases the English text, and renders **Estedad 7 (FD build) Regular** (`src/assets/fonts/fa/Estedad/Estedad-Regular.ttf`) — shaped RTL via arabic_reshaper + bidi, centred in the balloon body — with a two-pass size fit capped at 1.35× the smallest fitted size, `PAD_FRAC 0.09`, `LEADING 1.12`, `TRACK 0.975` (tighter tracking; never widen it), max 9 lines, ink `rgb(28,20,16)`, WEBP q92. Persian text rules (colloquial lines verbatim, زن/مرد order, Persian digits ۰-۹, ZWNJ preserved, no Latin digits, no extra letter-spacing, no re-wording) are in `references/typography-rules.md` Part B.
+4. Output goes next to the English file as `<name>.fa.webp`. If a line is too long, split it at a natural phrase boundary across two bubbles (manifest `lines` + `bubbles` override) — never reword.
+5. Re-check visually: every bubble legible, letters connected and shaped RTL, Persian digits, ZWNJ correct, text centred in the balloon, no clipped tails.
 6. **OG: never** create `.fa` OG files. If any `og.fa.png` / `course-og.fa.png` / `*.fa.png` exists, delete it.
 
 ## Stage 6 — Locale wiring and OG metadata
@@ -176,6 +178,7 @@ Then check every component that shows a section image (codemod only catches `/im
   - `waitlist`: `/ai-agent-course/*` uses `/course-og.png` (separate route layout/metadata); `/paid-workshop/*` and paid confirmation use `/og.png` via root layout.
   - Never switch the OG image by locale.
   - `website` has no comic OG yet — it still uses `/profile-image.png` (1024×1024) unless the user asks for a website comic OG.
+- Do not change the font/tracking stack: `src/lib/fonts.ts` (Pally `--font-english`, Estedad `--font-persian`, `adjustFontFallback: false`, unicode ranges that include `U+0020`/ZWNJ for Estedad) and `src/styles/globals.css` (`html[lang="fa"] body` Estedad-first, `letter-spacing: -0.02em`, `word-spacing: 0.09em` on body and form controls) — see `references/typography-rules.md` Part C.
 - No language switcher. Locale comes from `?lang=fa|en` (or `?locale=`), `NEXT_LOCALE` cookie, auto-detection.
 
 ## Stage 7 — Verification
@@ -186,7 +189,8 @@ Then check every component that shows a section image (codemod only catches `/im
    - FA images resolve to `/images/sections/*.fa.webp` and load (`naturalWidth > 0`); EN resolves to `/images/sections/*.webp`.
    - Aspect ratio/layout unchanged, no horizontal overflow, no console errors.
    - `og:image` and `twitter:image` are the same English card on both locales and return HTTP 200.
-4. Grep the touched copy/dialogues for banned characters and terms (`references/fa-dialogue-rules.md`), confirm panel/bubble counts match between `comic-dialogues-fa.md` and the prompt doc, and confirm every slot has both files.
+   - Typography: FA pages have `html[lang="fa"]`, computed `font-family` starts with the Estedad variable, `letter-spacing: -0.02em`, `word-spacing: 0.09em` on body/inputs/buttons, connected Persian letters, Persian digits; EN pages use Pally.
+4. Grep the touched copy/dialogues for banned characters and terms (`references/fa-dialogue-rules.md`), Latin digits in FA dialogues, confirm panel/bubble counts match between `comic-dialogues-fa.md` and the prompt doc, and confirm every slot has both files. Run the typography review pass in `references/typography-rules.md` (prompt: Marvel line + LETTERING clause + FINAL CHECK; images: italic caps, Estedad connected, no upright/sans/non-Persian-font output).
 5. Update `~/Documents/Default Project/TASKS.md` with what changed (tick only what is committed; nothing is done until committed and pushed).
 
 ## Stage 8 — Commit and push (Gate 3)
@@ -205,5 +209,9 @@ Then check every component that shows a section image (codemod only catches `/im
 - **`fa-bubbles.py` could not fit**: the line is too long for that balloon — split the approved line at a natural phrase boundary into two bubbles.
 - **`reletter.py` MISMATCH / could not fit**: same — count the visible bubbles in reading order and ensure line wrapping fits; shorten by splitting at a natural boundary only with user-approved text.
 - **Gemini wraps the prompt or changes wording**: prompt docs carry the exact text; reject the generation and rerun the slot rather than patching the image by hand.
+- **Generated lettering is upright, non-italic, sans-serif, thin or title-case**: never approve it — re-letter with `reletter.py` (Comic Neue Bold, shear 0.16, condense 0.90, UPPERCASE) and confirm the prompt carried the Marvel line + LETTERING clause + FINAL CHECK; regenerate the slot if bubbles are malformed.
+- **Persian letters disconnected or reversed**: text went into the image without arabic_reshaper + bidi — run it only through `fa-bubbles.py`, never hand-draw or raw-draw Persian.
+- **Persian rendered in Pally/system font or with wide tracking**: wrong font or tracking — `fa-bubbles.py` must use the repo's `Estedad-Regular.ttf` and `TRACK 0.975`; don't override the font, don't widen tracking; never accept leftover Latin digits or broken ZWNJ.
+- **Persian line overflows or could not fit**: split the approved line at a natural phrase boundary into an extra bubble (`lines` + `bubbles` override); never shrink past the 1.35× rule by hand or reword.
 - **`next dev` on a fresh translation JSON shows raw keys**: restart the dev server for that repo.
 - **`.fa` OG file exists**: delete it. OG is English only.

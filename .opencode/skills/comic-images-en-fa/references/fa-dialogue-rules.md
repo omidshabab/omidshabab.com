@@ -37,6 +37,13 @@ Persian dialogues live in `~/Documents/Default Project/comic-dialogues-fa.md`. T
 - Free workshop dialogues never mention the paid workshop; paid workshop dialogues never mention the free session; magnet never mentions the course.
 - Do not claim or imply settled facts the page does not have: waitlist items say the date and price are not final yet and only a name and email are needed; the free workshop runs every week and costs nothing; the readiness check takes four minutes; the scorecard takes four minutes.
 
+## Digits, ZWNJ and lettering
+
+- Every number in Persian dialogue is written with Persian digits `۰۱۲۳۴۵۶۷۸۹` — never Latin `0-9` inside a Persian line. Dates use Jalali month names (فروردین …), never Gregorian.
+- Keep ZWNJ (نیم‌فاصله, U+200C) inside words: «می‌سازم», «همین‌جا», «تایپ‌اسکریپت». Never replace it with a normal space and never delete it.
+- Never write Persian in Finglish or transliterate it; Latin only for accepted technical terms.
+- Bubbles draw the approved lines in **Estedad 7 (FD) Regular**, reshaped RTL; English bubbles draw in **Comic Neue Bold**, UPPERCASE and italic-sheared. Full rules and the mistakes to avoid: `references/typography-rules.md`.
+
 ## Counts (varied, never uniform across a page)
 
 - Bubbles: 3–6 per slot.
