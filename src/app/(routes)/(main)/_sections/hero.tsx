@@ -3,12 +3,13 @@
 import NewsletterForm from "@/components/newsletter-form";
 import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 const value_props = ["v1", "v2", "v3"] as const;
 
 const LandingHeroSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
   const t = useTranslations("hero");
+  const locale = useLocale();
 
   return (
     <SectionWrapper className="md:pt-0 border-0">
@@ -42,7 +43,7 @@ const LandingHeroSectionV1 = ({ webhookUrl }: { webhookUrl?: string }) => {
         <Image
           width={896}
           height={1200}
-          src="/images/sections/home-hero.webp"
+          src={locale === "fa" ? "/images/sections/home-hero.fa.webp" : "/images/sections/home-hero.webp"}
           loading="eager"
           alt={t("image_alt")}
           className="px-1 py-1 aspect-3/4 h-full w-full object-cover"

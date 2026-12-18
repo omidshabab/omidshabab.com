@@ -3,7 +3,7 @@
 import NewsletterForm from "@/components/newsletter-form";
 import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 const LandingWhatImBuildingSectionV1 = ({
   webhookUrl,
@@ -11,6 +11,7 @@ const LandingWhatImBuildingSectionV1 = ({
   webhookUrl?: string;
 }) => {
   const t = useTranslations("building");
+  const locale = useLocale();
 
   return (
     <SectionWrapper>
@@ -36,7 +37,7 @@ const LandingWhatImBuildingSectionV1 = ({
         <Image
           width={896}
           height={1200}
-          src="/images/sections/home-problem.webp"
+          src={locale === "fa" ? "/images/sections/home-problem.fa.webp" : "/images/sections/home-problem.webp"}
           alt={t("image_alt")}
           className="px-1 py-1 aspect-3/4 h-full w-full object-cover"
         />

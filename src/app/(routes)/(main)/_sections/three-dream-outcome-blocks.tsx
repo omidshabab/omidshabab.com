@@ -3,7 +3,7 @@
 import NewsletterForm from "@/components/newsletter-form";
 import SectionWrapper from "@/components/section-wrapper";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 const LandingThreeDreamOutcomeBlocksSectionV1 = ({
   webhookUrl,
@@ -11,6 +11,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
   webhookUrl?: string;
 }) => {
   const t = useTranslations("outcomes");
+  const locale = useLocale();
 
   return (
     <>
@@ -32,7 +33,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
           <Image
             width={896}
             height={1200}
-            src="/images/sections/home-value-1.webp"
+            src={locale === "fa" ? "/images/sections/home-value-1.fa.webp" : "/images/sections/home-value-1.webp"}
             alt={t("block1.image_alt")}
             className="px-1 py-1 aspect-3/4 h-full w-full object-cover"
           />
@@ -57,7 +58,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
           <Image
             width={896}
             height={1200}
-            src="/images/sections/home-value-2.webp"
+            src={locale === "fa" ? "/images/sections/home-value-2.fa.webp" : "/images/sections/home-value-2.webp"}
             alt={t("block2.image_alt")}
             className="px-1 py-1 aspect-3/4 h-full w-full object-cover"
           />
@@ -82,7 +83,7 @@ const LandingThreeDreamOutcomeBlocksSectionV1 = ({
           <Image
             width={896}
             height={1200}
-            src="/images/sections/home-value-3.webp"
+            src={locale === "fa" ? "/images/sections/home-value-3.fa.webp" : "/images/sections/home-value-3.webp"}
             alt={t("block3.image_alt")}
             className="px-1 py-1 aspect-3/4 h-full w-full object-cover"
           />
